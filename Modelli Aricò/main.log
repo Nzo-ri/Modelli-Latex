@@ -1,15 +1,15 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.6)  23 NOV 2026 12:56
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.6)  7 DEC 2026 11:35
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
  %&-line parsing enabled.
-**"c:/Users/Lorenzo/Desktop/Università/Magistrale/Modelli/Modelli-Latex/Modelli Aricò/main.tex"
-(c:/Users/Lorenzo/Desktop/Università/Magistrale/Modelli/Modelli-Latex/Modelli Aricò/main.tex
+**"d:/Lorenzo/Desktop/Università/Magistrale/1° anno/Modelli/Modelli Latex/Modelli Aricò/main.tex"
+(d:/Lorenzo/Desktop/Università/Magistrale/1° anno/Modelli/Modelli Latex/Modelli Aricò/main.tex
 LaTeX2e <2026-06-01>
 L3 programming layer <2026-09-09>
-(C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/base\report.cls
+(D:\Programmi\MiKTeX\tex/latex/base\report.cls
 Document Class: report 2025/01/22 v1.4n Standard LaTeX document class
-(C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/base\size11.clo
+(D:\Programmi\MiKTeX\tex/latex/base\size11.clo
 File: size11.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
 )
 \c@part=\count276
@@ -24,25 +24,25 @@ File: size11.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
 \abovecaptionskip=\skip49
 \belowcaptionskip=\skip50
 \bibindent=\dimen150
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+) (D:\Programmi\MiKTeX\tex/latex/graphics\graphicx.sty
 Package: graphicx 2026-05-17 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
+ (D:\Programmi\MiKTeX\tex/latex/graphics\keyval.sty
 Package: keyval 2026-05-17 v1.15 key=value parser (DPC)
 \KV@toks@=\toks17
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+) (D:\Programmi\MiKTeX\tex/latex/graphics\graphics.sty
 Package: graphics 2026-05-17 v1.4h Standard LaTeX Graphics (DPC,SPQR)
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty
+ (D:\Programmi\MiKTeX\tex/latex/graphics\trig.sty
 Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.cfg
+) (D:\Programmi\MiKTeX\tex/latex/graphics-cfg\graphics.cfg
 File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
 )
 Package graphics Info: Driver file: pdftex.def on input line 106.
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.def
+ (D:\Programmi\MiKTeX\tex/latex/graphics-def\pdftex.def
 File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
 ))
 \Gin@req@height=\dimen151
 \Gin@req@width=\dimen152
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/babel\babel.sty
+) (D:\Programmi\MiKTeX\tex/generic/babel\babel.sty
 Package: babel 2026/09/09 v26.12 The multilingual framework for LuaLaTeX, pdfLaTeX and XeLaTeX
 \babel@savecnt=\count285
 LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input line 2095.
@@ -54,7 +54,7 @@ LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) o
 LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) on input line 2128.
 \U@D=\dimen153
 \l@unhyphenated=\language79
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/babel\txtbabel.def)
+ (D:\Programmi\MiKTeX\tex/generic/babel\txtbabel.def)
 \bbl@readstream=\read2
 \bbl@dirlevel=\count286
 Package babel Info: Configuration files are deprecated, as
@@ -64,38 +64,38 @@ Package babel Info: Configuration files are deprecated, as
 *************************************
 * Local config file bblopts.cfg used
 *
-(C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/arabi\bblopts.cfg
+(D:\Programmi\MiKTeX\tex/latex/arabi\bblopts.cfg
 File: bblopts.cfg 2005/09/08 v0.1 add Arabic and Farsi to "declared" options of babel
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/babel/locale/it\babel-italian.tex)
+) (D:\Programmi\MiKTeX\tex/generic/babel/locale/it\babel-italian.tex)
 Package babel Info: Importing font and identification data for 'italian'
 (babel)             from babel-it.ini. Reported on input line 4459.
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/babel-italian\italian.ldf
+ (D:\Programmi\MiKTeX\tex/latex/babel-italian\italian.ldf
 Language: italian 2026/01/13 v.1.5.02 Italian support for the babel system
 \it@lettering=\count287
 \it@doublequoteactive=\count288
 \it@ISOcompliance=\count289
-)) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
+)) (D:\Programmi\MiKTeX\tex/latex/etoolbox\etoolbox.sty
 Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
 \etb@tempcnta=\count290
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/inputenx\inputenx.sty
+) (D:\Programmi\MiKTeX\tex/latex/inputenx\inputenx.sty
 Package: inputenx 2019/11/29 v1.12 Enhanced input encoding handling (HO)
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/inputenx\ix-alias.def
+ (D:\Programmi\MiKTeX\tex/latex/inputenx\ix-alias.def
 File: ix-alias.def 2019/11/29 v1.12 Alias list (inputenx)
 )
 Package inputenx Info: Encoding name: utf8
 (inputenx)             Encoding file: utf8.def
 (inputenx)              on input line 175.
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/base\inputenc.sty
+ (D:\Programmi\MiKTeX\tex/latex/base\inputenc.sty
 Package: inputenc 2024/02/08 v1.3d Input encoding file
 \inpenc@prehook=\toks18
 \inpenc@posthook=\toks19
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/base\utf8.def
+) (D:\Programmi\MiKTeX\tex/latex/base\utf8.def
 File: utf8.def 2022/06/07 v1.3c UTF-8 support
 Now handling font encoding OML ...
 ... no UTF-8 mapping file for font encoding OML
 Now handling font encoding OMS ...
 ... processing UTF-8 mapping file for font encoding OMS
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/base\omsenc.dfu
+ (D:\Programmi\MiKTeX\tex/latex/base\omsenc.dfu
 File: omsenc.dfu 2022/06/07 v1.3c UTF-8 support
    defining Unicode char U+00A7 (decimal 167)
    defining Unicode char U+00B6 (decimal 182)
@@ -106,7 +106,7 @@ File: omsenc.dfu 2022/06/07 v1.3c UTF-8 support
 )
 Now handling font encoding OT1 ...
 ... processing UTF-8 mapping file for font encoding OT1
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/base\ot1enc.dfu
+ (D:\Programmi\MiKTeX\tex/latex/base\ot1enc.dfu
 File: ot1enc.dfu 2022/06/07 v1.3c UTF-8 support
    defining Unicode char U+00A0 (decimal 160)
    defining Unicode char U+00A1 (decimal 161)
@@ -154,7 +154,7 @@ File: ot1enc.dfu 2022/06/07 v1.3c UTF-8 support
 )
 Now handling font encoding T1 ...
 ... processing UTF-8 mapping file for font encoding T1
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/base\t1enc.dfu
+ (D:\Programmi\MiKTeX\tex/latex/base\t1enc.dfu
 File: t1enc.dfu 2022/06/07 v1.3c UTF-8 support
    defining Unicode char U+00A0 (decimal 160)
    defining Unicode char U+00A1 (decimal 161)
@@ -433,7 +433,7 @@ File: t1enc.dfu 2022/06/07 v1.3c UTF-8 support
 )
 Now handling font encoding TS1 ...
 ... processing UTF-8 mapping file for font encoding TS1
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/base\ts1enc.dfu
+ (D:\Programmi\MiKTeX\tex/latex/base\ts1enc.dfu
 File: ts1enc.dfu 2022/06/07 v1.3c UTF-8 support
    defining Unicode char U+00A2 (decimal 162)
    defining Unicode char U+00A3 (decimal 163)
@@ -525,9 +525,9 @@ Now handling font encoding U ...
    defining Unicode char U+2122 (decimal 8482)
    defining Unicode char U+2423 (decimal 9251)
    defining Unicode char U+FEFF (decimal 65279)
-)) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/tools\indentfirst.sty
+)) (D:\Programmi\MiKTeX\tex/latex/tools\indentfirst.sty
 Package: indentfirst 2023/07/02 v1.03 Indent first paragraph (DPC)
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.sty
+) (D:\Programmi\MiKTeX\tex/latex/microtype\microtype.sty
 Package: microtype 2026/03/01 v3.2d Micro-typographical refinements (RS)
 \MT@toks=\toks20
 \MT@tempbox=\box53
@@ -541,27 +541,27 @@ LaTeX Info: Redefining \textls on input line 1449.
 LaTeX Info: Redefining \microtypecontext on input line 2053.
 LaTeX Info: Redefining \textmicrotypecontext on input line 2070.
 \MT@listname@count=\count292
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype-pdftex.def
+ (D:\Programmi\MiKTeX\tex/latex/microtype\microtype-pdftex.def
 File: microtype-pdftex.def 2026/03/01 v3.2d Definitions specific to pdftex (RS)
 LaTeX Info: Redefining \lsstyle on input line 944.
 LaTeX Info: Redefining \lslig on input line 944.
 \MT@outer@space=\skip51
 )
 Package microtype Info: Loading configuration file microtype.cfg.
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.cfg
+ (D:\Programmi\MiKTeX\tex/latex/microtype\microtype.cfg
 File: microtype.cfg 2026/03/01 v3.2d microtype main configuration file (RS)
 )
 LaTeX Info: Redefining \microtypesetup on input line 3065.
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/mhchem\mhchem.sty
+) (D:\Programmi\MiKTeX\tex/latex/mhchem\mhchem.sty
 Package: mhchem 2024/01/29 v4.10 for typesetting chemical formulae
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\expl3.sty
+ (D:\Programmi\MiKTeX\tex/latex/l3kernel\expl3.sty
 Package: expl3 2026-09-09 L3 programming layer (loader) 
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\l3backend-pdftex.def
+ (D:\Programmi\MiKTeX\tex/latex/l3kernel\l3backend-pdftex.def
 File: l3backend-pdftex.def 2026-09-09 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count293
-)) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/l3keys2e\l3keys2e.sty
+)) (D:\Programmi\MiKTeX\tex/latex/l3packages/l3keys2e\l3keys2e.sty
 Package: l3keys2e 2025-10-09 LaTeX2e option processing using LaTeX3 keys
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/tools\calc.sty
+) (D:\Programmi\MiKTeX\tex/latex/tools\calc.sty
 Package: calc 2025/03/01 v4.3b Infix arithmetic (KKT,FJ)
 \calc@Acount=\count294
 \calc@Bcount=\count295
@@ -573,21 +573,21 @@ LaTeX Info: Redefining \setlength on input line 86.
 LaTeX Info: Redefining \addtolength on input line 87.
 \calc@Ccount=\count296
 \calc@Cskip=\skip54
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+) (D:\Programmi\MiKTeX\tex/latex/amsmath\amsmath.sty
 Package: amsmath 2026/05/19 v2.18d AMS math features
 \@mathmargin=\skip55
 
 For additional information on amsmath, use the `?' option.
-(C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+(D:\Programmi\MiKTeX\tex/latex/amsmath\amstext.sty
 Package: amstext 2024/11/17 v2.01 AMS text
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty
+ (D:\Programmi\MiKTeX\tex/latex/amsmath\amsgen.sty
 File: amsgen.sty 1999/11/30 v2.0 generic functions
 \@emptytoks=\toks22
 \ex@=\dimen157
-)) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty
+)) (D:\Programmi\MiKTeX\tex/latex/amsmath\amsbsy.sty
 Package: amsbsy 1999/11/29 v1.2d Bold Symbols
 \pmbraise@=\dimen158
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty
+) (D:\Programmi\MiKTeX\tex/latex/amsmath\amsopn.sty
 Package: amsopn 2022/04/08 v2.04 operator names
 )
 \inf@bad=\count297
@@ -637,7 +637,7 @@ LaTeX Info: Redefining \Relbar on input line 970.
 \mathdisplay@stack=\toks26
 LaTeX Info: Redefining \[ on input line 2965.
 LaTeX Info: Redefining \] on input line 2966.
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/chemgreek\chemgreek.sty (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/xparse\xparse.sty
+) (D:\Programmi\MiKTeX\tex/latex/chemgreek\chemgreek.sty (D:\Programmi\MiKTeX\tex/latex/l3packages/xparse\xparse.sty
 Package: xparse 2025-10-09 L3 Experimental document command parser
 )
 Package: chemgreek 2020/01/16 v1.1a interface for upright Greek letters for use in chemistry (CN)
@@ -668,9 +668,9 @@ Package mhchem Warning: You did not specify a 'version' option for the mhchem
 (mhchem)                compatibility mode), because you might get slightly
 (mhchem)                different output with the same input in future versions.
 
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/setspace\setspace.sty
+) (D:\Programmi\MiKTeX\tex/latex/setspace\setspace.sty
 Package: setspace 2022/12/04 v6.7b set line spacing
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/yfonts\yfonts.sty
+) (D:\Programmi\MiKTeX\tex/latex/yfonts\yfonts.sty
 Package: yfonts 2019/04/04 v1.4 (WaS&NP)
 Now handling font encoding LY ...
 ... no UTF-8 mapping file for font encoding LY
@@ -678,22 +678,22 @@ Now handling font encoding LYG ...
 ... no UTF-8 mapping file for font encoding LYG
 LaTeX Encoding Info:    Redeclaring text command \" (encoding LYG) on input line 58.
 LaTeX Encoding Info:    Text composite with undeclared \" in encoding LYG on input line 58.
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/graphics\color.sty
+) (D:\Programmi\MiKTeX\tex/latex/graphics\color.sty
 Package: color 2026-05-17 v1.3f Standard LaTeX Color (DPC)
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg
+ (D:\Programmi\MiKTeX\tex/latex/graphics-cfg\color.cfg
 File: color.cfg 2016/01/02 v1.6 sample color configuration
 )
 Package color Info: Driver file: pdftex.def on input line 149.
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/comment\comment.sty
+ (D:\Programmi\MiKTeX\tex/latex/graphics\mathcolor.ltx)) (D:\Programmi\MiKTeX\tex/latex/comment\comment.sty
 \CommentStream=\write3
- Excluding comment 'comment') (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/wrapfig\wrapfig.sty
+ Excluding comment 'comment') (D:\Programmi\MiKTeX\tex/latex/wrapfig\wrapfig.sty
 \wrapoverhang=\dimen170
 \WF@size=\dimen171
 \c@WF@wrappedlines=\count313
 \WF@box=\box56
 \WF@everypar=\toks27
 Package: wrapfig 2003/01/31  v 3.6
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/lettrine\lettrine.sty
+) (D:\Programmi\MiKTeX\tex/latex/lettrine\lettrine.sty
 File: lettrine.sty 2025-12-06 v2.83 (Daniel Flipo)
 \c@DefaultLines=\count314
 \c@DefaultDepth=\count315
@@ -723,63 +723,63 @@ File: lettrine.sty 2025-12-06 v2.83 (Daniel Flipo)
 \L@finaldp=\dimen192
 
 Loading lettrine.cfg
-(C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/lettrine\lettrine.cfg)
+(D:\Programmi\MiKTeX\tex/latex/lettrine\lettrine.cfg)
 \Lettrine@tweaks=\toks28
 \Llist@everypar=\toks29
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/tocbibind\tocbibind.sty
+) (D:\Programmi\MiKTeX\tex/latex/tocbibind\tocbibind.sty
 Package: tocbibind 2026/06/01 v1.5l extra ToC listings
 Package tocbibind Info: The document has chapter divisions on input line 50.
 
 
 Package tocbibind Note: Using chapter style headings, unless overridden.
 
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+) (D:\Programmi\MiKTeX\tex/latex/hyperref\hyperref.sty
 Package: hyperref 2026-06-17 v7.01r Hypertext links for LaTeX
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty
+ (D:\Programmi\MiKTeX\tex/generic/iftex\iftex.sty
 Package: iftex 2024/12/12 v1.0g TeX engine tests
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+) (D:\Programmi\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
 Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefinekeys.sty
+) (D:\Programmi\MiKTeX\tex/generic/kvdefinekeys\kvdefinekeys.sty
 Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.sty
+) (D:\Programmi\MiKTeX\tex/generic/pdfescape\pdfescape.sty
 Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
+ (D:\Programmi\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
 Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds.sty
+) (D:\Programmi\MiKTeX\tex/generic/pdftexcmds\pdftexcmds.sty
 Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO)
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.sty
+ (D:\Programmi\MiKTeX\tex/generic/infwarerr\infwarerr.sty
 Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
 )
 Package pdftexcmds Info: \pdf@primitive is available.
 Package pdftexcmds Info: \pdf@ifprimitive is available.
 Package pdftexcmds Info: \pdfdraftmode found.
-)) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty
+)) (D:\Programmi\MiKTeX\tex/latex/hycolor\hycolor.sty
 Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+) (D:\Programmi\MiKTeX\tex/latex/hyperref\nameref.sty
 Package: nameref 2026-01-29 v2.58 Cross-referencing by name of section
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty
+ (D:\Programmi\MiKTeX\tex/latex/refcount\refcount.sty
 Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettitlestring.sty
+) (D:\Programmi\MiKTeX\tex/generic/gettitlestring\gettitlestring.sty
 Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+ (D:\Programmi\MiKTeX\tex/latex/kvoptions\kvoptions.sty
 Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
 ))
 \c@section@level=\count318
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.sty
+) (D:\Programmi\MiKTeX\tex/generic/stringenc\stringenc.sty
 Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO)
 )
 \@linkdim=\dimen193
 \Hy@linkcounter=\count319
 \Hy@pagecounter=\count320
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
+ (D:\Programmi\MiKTeX\tex/latex/hyperref\pd1enc.def
 File: pd1enc.def 2026-06-17 v7.01r Hyperref: PDFDocEncoding definition (HO)
 Now handling font encoding PD1 ...
 ... no UTF-8 mapping file for font encoding PD1
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
+) (D:\Programmi\MiKTeX\tex/generic/intcalc\intcalc.sty
 Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
 )
 \Hy@SavedSpaceFactor=\count321
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def
+ (D:\Programmi\MiKTeX\tex/latex/hyperref\puenc.def
 File: puenc.def 2026-06-17 v7.01r Hyperref: PDF Unicode definition (HO)
 Now handling font encoding PU ...
 ... no UTF-8 mapping file for font encoding PU
@@ -792,15 +792,15 @@ Package hyperref Info: Backreferencing OFF on input line 4219.
 Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
 Package hyperref Info: Bookmarks ON on input line 4466.
 \c@Hy@tempcnt=\count322
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty
+ (D:\Programmi\MiKTeX\tex/latex/url\url.sty
 \Urlmuskip=\muskip18
 Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
 )
 LaTeX Info: Redefining \url on input line 4805.
 \XeTeXLinkMargin=\dimen194
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+ (D:\Programmi\MiKTeX\tex/generic/bitset\bitset.sty
 Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc.sty
+ (D:\Programmi\MiKTeX\tex/generic/bigintcalc\bigintcalc.sty
 Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO)
 ))
 \Fld@menulength=\count323
@@ -818,21 +818,21 @@ Package hyperref Info: PDF/A mode OFF on input line 6121.
 \c@Hfootnote=\count326
 )
 Package hyperref Info: Driver (autodetected): hpdftex.
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+ (D:\Programmi\MiKTeX\tex/latex/hyperref\hpdftex.def
 File: hpdftex.def 2026-06-17 v7.01r Hyperref driver for pdfTeX
 \Fld@listcount=\count327
 \c@bookmark@seq@number=\count328
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfilecheck.sty
+ (D:\Programmi\MiKTeX\tex/latex/rerunfilecheck\rerunfilecheck.sty
 Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniquecounter.sty
+ (D:\Programmi\MiKTeX\tex/generic/uniquecounter\uniquecounter.sty
 Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
 )
 Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 284.
 )
 \Hy@SectionHShift=\skip68
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
+) (D:\Programmi\MiKTeX\tex/latex/geometry\geometry.sty
 Package: geometry 2026/03/07 v6.0 Page Geometry
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+ (D:\Programmi\MiKTeX\tex/generic/iftex\ifvtex.sty
 Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
 )
 \Gm@cnth=\count329
@@ -847,7 +847,7 @@ Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
 \Gm@layouthoffset=\dimen259
 \Gm@layoutvoffset=\dimen260
 \Gm@dimlist=\toks30
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg)) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/titlesec\titlesec.sty
+ (D:\Programmi\MiKTeX\tex/latex/geometry\geometry.cfg)) (D:\Programmi\MiKTeX\tex/latex/titlesec\titlesec.sty
 Package: titlesec 2025/01/04 v2.17 Sectioning titles
 \ttl@box=\box58
 \beforetitleunit=\skip69
@@ -858,24 +858,24 @@ Package: titlesec 2025/01/04 v2.17 Sectioning titles
 \titlewidth=\dimen263
 \titlewidthlast=\dimen264
 \titlewidthfirst=\dimen265
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcolorbox.sty
+) (D:\Programmi\MiKTeX\tex/latex/tcolorbox\tcolorbox.sty
 Package: tcolorbox 2026/05/28 version 6.10.0 text color boxes
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/pgf/frontendlayer\tikz.sty (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgf.sty (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfrcs.sty (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil-common.tex
+ (D:\Programmi\MiKTeX\tex/latex/pgf/frontendlayer\tikz.sty (D:\Programmi\MiKTeX\tex/latex/pgf/basiclayer\pgf.sty (D:\Programmi\MiKTeX\tex/latex/pgf/utilities\pgfrcs.sty (D:\Programmi\MiKTeX\tex/generic/pgf/utilities\pgfutil-common.tex
 \pgfutil@everybye=\toks32
 \pgfutil@tempdima=\dimen266
 \pgfutil@tempdimb=\dimen267
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil-latex.def
+) (D:\Programmi\MiKTeX\tex/generic/pgf/utilities\pgfutil-latex.def
 \pgfutil@abb=\box59
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfrcs.code.tex (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf\pgf.revision.tex)
+) (D:\Programmi\MiKTeX\tex/generic/pgf/utilities\pgfrcs.code.tex (D:\Programmi\MiKTeX\tex/generic/pgf\pgf.revision.tex)
 Package: pgfrcs 2026-08-01 v3.1.12 (3.1.12)
 ))
 Package: pgf 2026-08-01 v3.1.12 (3.1.12)
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgfcore.sty (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/pgf/systemlayer\pgfsys.sty (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys.code.tex
+ (D:\Programmi\MiKTeX\tex/latex/pgf/basiclayer\pgfcore.sty (D:\Programmi\MiKTeX\tex/latex/pgf/systemlayer\pgfsys.sty (D:\Programmi\MiKTeX\tex/generic/pgf/systemlayer\pgfsys.code.tex
 Package: pgfsys 2026-08-01 v3.1.12 (3.1.12)
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys.code.tex
+ (D:\Programmi\MiKTeX\tex/generic/pgf/utilities\pgfkeys.code.tex
 \pgfkeys@pathtoks=\toks33
 \pgfkeys@temptoks=\toks34
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeyslibraryfiltered.code.tex
+ (D:\Programmi\MiKTeX\tex/generic/pgf/utilities\pgfkeyslibraryfiltered.code.tex
 \pgfkeys@tmptoks=\toks35
 ))
 \pgf@x=\dimen268
@@ -898,28 +898,28 @@ Package: pgfsys 2026-08-01 v3.1.12 (3.1.12)
 \t@pgf@tokb=\toks37
 \t@pgf@tokc=\toks38
 \pgf@sys@id@count=\count336
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgf.cfg
+ (D:\Programmi\MiKTeX\tex/generic/pgf/systemlayer\pgf.cfg
 File: pgf.cfg 2026-08-01 v3.1.12 (3.1.12)
 )
 Driver file for pgf: pgfsys-pdftex.def
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys-pdftex.def
+ (D:\Programmi\MiKTeX\tex/generic/pgf/systemlayer\pgfsys-pdftex.def
 File: pgfsys-pdftex.def 2026-08-01 v3.1.12 (3.1.12)
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys-common-pdf.def
+ (D:\Programmi\MiKTeX\tex/generic/pgf/systemlayer\pgfsys-common-pdf.def
 File: pgfsys-common-pdf.def 2026-08-01 v3.1.12 (3.1.12)
-))) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsyssoftpath.code.tex
+))) (D:\Programmi\MiKTeX\tex/generic/pgf/systemlayer\pgfsyssoftpath.code.tex
 File: pgfsyssoftpath.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgfsyssoftpath@smallbuffer@items=\count337
 \pgfsyssoftpath@bigbuffer@items=\count338
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsysprotocol.code.tex
+) (D:\Programmi\MiKTeX\tex/generic/pgf/systemlayer\pgfsysprotocol.code.tex
 File: pgfsysprotocol.code.tex 2026-08-01 v3.1.12 (3.1.12)
-)) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+)) (D:\Programmi\MiKTeX\tex/latex/xcolor\xcolor.sty
 Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg
+ (D:\Programmi\MiKTeX\tex/latex/graphics-cfg\color.cfg
 File: color.cfg 2016/01/02 v1.6 sample color configuration
 )
 Package xcolor Info: Driver file: pdftex.def on input line 274.
 LaTeX Info: Redefining \color on input line 762.
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)
+ (D:\Programmi\MiKTeX\tex/latex/graphics\mathcolor.ltx)
 Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
 Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
 Package xcolor Info: Model `RGB' extended on input line 1365.
@@ -929,18 +929,18 @@ Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
 Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
 Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
 Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore.code.tex
+) (D:\Programmi\MiKTeX\tex/generic/pgf/basiclayer\pgfcore.code.tex
 Package: pgfcore 2026-08-01 v3.1.12 (3.1.12)
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code.tex (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathutil.code.tex) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathparser.code.tex
+ (D:\Programmi\MiKTeX\tex/generic/pgf/math\pgfmath.code.tex (D:\Programmi\MiKTeX\tex/generic/pgf/math\pgfmathutil.code.tex) (D:\Programmi\MiKTeX\tex/generic/pgf/math\pgfmathparser.code.tex
 \pgfmath@dimen=\dimen278
 \pgfmath@count=\count339
 \pgfmath@box=\box60
 \pgfmath@toks=\toks39
 \pgfmath@stack@operand=\toks40
 \pgfmath@stack@operation=\toks41
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.code.tex) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.basic.code.tex) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.trigonometric.code.tex) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.random.code.tex) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.comparison.code.tex) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.base.code.tex) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.round.code.tex) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.misc.code.tex) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.integerarithmetics.code.tex) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathcalc.code.tex) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfloat.code.tex
+) (D:\Programmi\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.code.tex) (D:\Programmi\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.basic.code.tex) (D:\Programmi\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.trigonometric.code.tex) (D:\Programmi\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.random.code.tex) (D:\Programmi\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.comparison.code.tex) (D:\Programmi\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.base.code.tex) (D:\Programmi\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.round.code.tex) (D:\Programmi\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.misc.code.tex) (D:\Programmi\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.integerarithmetics.code.tex) (D:\Programmi\MiKTeX\tex/generic/pgf/math\pgfmathcalc.code.tex) (D:\Programmi\MiKTeX\tex/generic/pgf/math\pgfmathfloat.code.tex
 \c@pgfmathroundto@lastzeros=\count340
-)) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfint.code.tex) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepoints.code.tex
+)) (D:\Programmi\MiKTeX\tex/generic/pgf/math\pgfint.code.tex) (D:\Programmi\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepoints.code.tex
 File: pgfcorepoints.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgf@picminx=\dimen279
 \pgf@picmaxx=\dimen280
@@ -956,75 +956,75 @@ File: pgfcorepoints.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgf@yy=\dimen290
 \pgf@zx=\dimen291
 \pgf@zy=\dimen292
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepathconstruct.code.tex
+) (D:\Programmi\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepathconstruct.code.tex
 File: pgfcorepathconstruct.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgf@path@lastx=\dimen293
 \pgf@path@lasty=\dimen294
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepathusage.code.tex
+) (D:\Programmi\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepathusage.code.tex
 File: pgfcorepathusage.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgf@shorten@end@additional=\dimen295
 \pgf@shorten@start@additional=\dimen296
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorescopes.code.tex
+) (D:\Programmi\MiKTeX\tex/generic/pgf/basiclayer\pgfcorescopes.code.tex
 File: pgfcorescopes.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgfpic=\box61
 \pgf@hbox=\box62
 \pgf@layerbox@main=\box63
 \pgf@picture@serial@count=\count341
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoregraphicstate.code.tex
+) (D:\Programmi\MiKTeX\tex/generic/pgf/basiclayer\pgfcoregraphicstate.code.tex
 File: pgfcoregraphicstate.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgflinewidth=\dimen297
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoretransformations.code.tex
+) (D:\Programmi\MiKTeX\tex/generic/pgf/basiclayer\pgfcoretransformations.code.tex
 File: pgfcoretransformations.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgf@pt@x=\dimen298
 \pgf@pt@y=\dimen299
 \pgf@pt@temp=\dimen300
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorequick.code.tex
+) (D:\Programmi\MiKTeX\tex/generic/pgf/basiclayer\pgfcorequick.code.tex
 File: pgfcorequick.code.tex 2026-08-01 v3.1.12 (3.1.12)
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreobjects.code.tex
+) (D:\Programmi\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreobjects.code.tex
 File: pgfcoreobjects.code.tex 2026-08-01 v3.1.12 (3.1.12)
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepathprocessing.code.tex
+) (D:\Programmi\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepathprocessing.code.tex
 File: pgfcorepathprocessing.code.tex 2026-08-01 v3.1.12 (3.1.12)
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorearrows.code.tex
+) (D:\Programmi\MiKTeX\tex/generic/pgf/basiclayer\pgfcorearrows.code.tex
 File: pgfcorearrows.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgfarrowsep=\dimen301
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreshade.code.tex
+) (D:\Programmi\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreshade.code.tex
 File: pgfcoreshade.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgf@max=\dimen302
 \pgf@sys@shading@range@num=\count342
 \pgf@shadingcount=\count343
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreimage.code.tex
+) (D:\Programmi\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreimage.code.tex
 File: pgfcoreimage.code.tex 2026-08-01 v3.1.12 (3.1.12)
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreexternal.code.tex
+) (D:\Programmi\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreexternal.code.tex
 File: pgfcoreexternal.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgfexternal@startupbox=\box64
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorelayers.code.tex
+) (D:\Programmi\MiKTeX\tex/generic/pgf/basiclayer\pgfcorelayers.code.tex
 File: pgfcorelayers.code.tex 2026-08-01 v3.1.12 (3.1.12)
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoretransparency.code.tex
+) (D:\Programmi\MiKTeX\tex/generic/pgf/basiclayer\pgfcoretransparency.code.tex
 File: pgfcoretransparency.code.tex 2026-08-01 v3.1.12 (3.1.12)
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepatterns.code.tex
+) (D:\Programmi\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepatterns.code.tex
 File: pgfcorepatterns.code.tex 2026-08-01 v3.1.12 (3.1.12)
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorerdf.code.tex
+) (D:\Programmi\MiKTeX\tex/generic/pgf/basiclayer\pgfcorerdf.code.tex
 File: pgfcorerdf.code.tex 2026-08-01 v3.1.12 (3.1.12)
-))) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmoduleshapes.code.tex
+))) (D:\Programmi\MiKTeX\tex/generic/pgf/modules\pgfmoduleshapes.code.tex
 File: pgfmoduleshapes.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgfnodeparttextbox=\box65
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmoduleplot.code.tex
+) (D:\Programmi\MiKTeX\tex/generic/pgf/modules\pgfmoduleplot.code.tex
 File: pgfmoduleplot.code.tex 2026-08-01 v3.1.12 (3.1.12)
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfcomp-version-0-65.sty
+) (D:\Programmi\MiKTeX\tex/latex/pgf/compatibility\pgfcomp-version-0-65.sty
 Package: pgfcomp-version-0-65 2026-08-01 v3.1.12 (3.1.12)
 \pgf@nodesepstart=\dimen303
 \pgf@nodesepend=\dimen304
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfcomp-version-1-18.sty
+) (D:\Programmi\MiKTeX\tex/latex/pgf/compatibility\pgfcomp-version-1-18.sty
 Package: pgfcomp-version-1-18 2026-08-01 v3.1.12 (3.1.12)
-)) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgffor.sty (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfkeys.sty (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys.code.tex)) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/pgf/math\pgfmath.sty (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code.tex)) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgffor.code.tex
+)) (D:\Programmi\MiKTeX\tex/latex/pgf/utilities\pgffor.sty (D:\Programmi\MiKTeX\tex/latex/pgf/utilities\pgfkeys.sty (D:\Programmi\MiKTeX\tex/generic/pgf/utilities\pgfkeys.code.tex)) (D:\Programmi\MiKTeX\tex/latex/pgf/math\pgfmath.sty (D:\Programmi\MiKTeX\tex/generic/pgf/math\pgfmath.code.tex)) (D:\Programmi\MiKTeX\tex/generic/pgf/utilities\pgffor.code.tex
 Package: pgffor 2026-08-01 v3.1.12 (3.1.12)
 \pgffor@iter=\dimen305
 \pgffor@skip=\dimen306
 \pgffor@stack=\toks42
 \pgffor@toks=\toks43
-)) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz\tikz.code.tex
+)) (D:\Programmi\MiKTeX\tex/generic/pgf/frontendlayer/tikz\tikz.code.tex
 Package: tikz 2026-08-01 v3.1.12 (3.1.12)
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibraryplothandlers.code.tex
+ (D:\Programmi\MiKTeX\tex/generic/pgf/libraries\pgflibraryplothandlers.code.tex
 File: pgflibraryplothandlers.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgf@plot@mark@count=\count344
 \pgfplotmarksize=\dimen307
@@ -1045,23 +1045,23 @@ File: pgflibraryplothandlers.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \tikznumberofchildren=\count346
 \tikznumberofcurrentchild=\count347
 \tikz@fig@count=\count348
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodulematrix.code.tex
+ (D:\Programmi\MiKTeX\tex/generic/pgf/modules\pgfmodulematrix.code.tex
 File: pgfmodulematrix.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgfmatrixcurrentrow=\count349
 \pgfmatrixcurrentcolumn=\count350
 \pgf@matrix@numberofcolumns=\count351
 )
 \tikz@expandcount=\count352
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarytopaths.code.tex
+ (D:\Programmi\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarytopaths.code.tex
 File: tikzlibrarytopaths.code.tex 2026-08-01 v3.1.12 (3.1.12)
-))) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/tools\verbatim.sty
+))) (D:\Programmi\MiKTeX\tex/latex/tools\verbatim.sty
 Package: verbatim 2024-01-22 v1.5x LaTeX2e package for verbatim enhancements
 \every@verbatim=\toks44
 \verbatim@line=\toks45
 \verbatim@in@stream=\read4
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/environ\environ.sty
+) (D:\Programmi\MiKTeX\tex/latex/environ\environ.sty
 Package: environ 2014/05/04 v0.3 A new way to define environments
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/trimspaces\trimspaces.sty
+ (D:\Programmi\MiKTeX\tex/latex/trimspaces\trimspaces.sty
 Package: trimspaces 2009/09/17 v1.1 Trim spaces around a token list
 ))
 \tcb@titlebox=\box70
@@ -1077,47 +1077,47 @@ Package: trimspaces 2009/09/17 v1.1 Trim spaces around a token list
 \tcb@temp=\box76
 \tcb@temp=\box77
 \tcb@temp=\box78
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcbraster.code.tex
+ (D:\Programmi\MiKTeX\tex/latex/tcolorbox\tcbraster.code.tex
 Library (tcolorbox): 'tcbraster.code.tex' version '6.10.0'
 \c@tcbrastercolumn=\count356
 \c@tcbrasterrow=\count357
 \c@tcbrasternum=\count358
 \c@tcbraster=\count359
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcbskins.code.tex
+) (D:\Programmi\MiKTeX\tex/latex/tcolorbox\tcbskins.code.tex
 Library (tcolorbox): 'tcbskins.code.tex' version '6.10.0'
-(C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/tikzfill\tikzfill.image.sty
+(D:\Programmi\MiKTeX\tex/latex/tikzfill\tikzfill.image.sty
 Package: tikzfill.image 2026/04/23 v1.2.0 Image filling library for TikZ
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/tikzfill\tikzlibraryfill.image.code.tex
+ (D:\Programmi\MiKTeX\tex/latex/tikzfill\tikzlibraryfill.image.code.tex
 File: tikzlibraryfill.image.code.tex 2026/04/23 v1.2.0 Image filling library
 \l__tikzfill_tmpa_dim=\dimen317
 \l__tikzfill_tmpb_dim=\dimen318
 \l__tikzfill_img_box=\box79
-)) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcbskinsjigsaw.code.tex
+)) (D:\Programmi\MiKTeX\tex/latex/tcolorbox\tcbskinsjigsaw.code.tex
 Library (tcolorbox): 'tcbskinsjigsaw.code.tex' version '6.10.0'
-)) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcbbreakable.code.tex
+)) (D:\Programmi\MiKTeX\tex/latex/tcolorbox\tcbbreakable.code.tex
 Library (tcolorbox): 'tcbbreakable.code.tex' version '6.10.0'
-(C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/pdfcol\pdfcol.sty
+(D:\Programmi\MiKTeX\tex/latex/pdfcol\pdfcol.sty
 Package: pdfcol 2022-09-21 v1.7 Handle new color stacks for pdfTeX (HO)
 )
 Package pdfcol Info: New color stack `tcb@breakable' = 1 on input line 23.
 \tcb@testbox=\box80
 \tcb@totalupperbox=\box81
 \tcb@totallowerbox=\box82
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcbhooks.code.tex
+) (D:\Programmi\MiKTeX\tex/latex/tcolorbox\tcbhooks.code.tex
 Library (tcolorbox): 'tcbhooks.code.tex' version '6.10.0'
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcbtheorems.code.tex
+) (D:\Programmi\MiKTeX\tex/latex/tcolorbox\tcbtheorems.code.tex
 Library (tcolorbox): 'tcbtheorems.code.tex' version '6.10.0'
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcbfitting.code.tex
+) (D:\Programmi\MiKTeX\tex/latex/tcolorbox\tcbfitting.code.tex
 Library (tcolorbox): 'tcbfitting.code.tex' version '6.10.0'
 \tcbfitdim=\dimen319
 \tcb@lowerfitdim=\dimen320
 \tcb@upperfitdim=\dimen321
 \tcb@cur@hbadness=\count360
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcblistingsutf8.code.tex
+) (D:\Programmi\MiKTeX\tex/latex/tcolorbox\tcblistingsutf8.code.tex
 Library (tcolorbox): 'tcblistingsutf8.code.tex' version '6.10.0'
-(C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcblistings.code.tex
+(D:\Programmi\MiKTeX\tex/latex/tcolorbox\tcblistings.code.tex
 Library (tcolorbox): 'tcblistings.code.tex' version '6.10.0'
-(C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.sty
+(D:\Programmi\MiKTeX\tex/latex/listings\listings.sty
 \lst@mode=\count361
 \lst@gtempboxa=\box83
 \lst@token=\toks46
@@ -1130,67 +1130,67 @@ Library (tcolorbox): 'tcblistings.code.tex' version '6.10.0'
 \lst@newlines=\count365
 \lst@lineno=\count366
 \lst@maxwidth=\dimen325
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstpatch.sty
+ (D:\Programmi\MiKTeX\tex/latex/listings\lstpatch.sty
 File: lstpatch.sty 2025/11/14 1.11b (Carsten Heinz)
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstmisc.sty
+) (D:\Programmi\MiKTeX\tex/latex/listings\lstmisc.sty
 File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
 \c@lstnumber=\count367
 \lst@skipnumbers=\count368
 \lst@framebox=\box84
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.cfg
+) (D:\Programmi\MiKTeX\tex/latex/listings\listings.cfg
 File: listings.cfg 2025/11/14 1.11b listings configuration
 ))
 Package: listings 2025/11/14 1.11b (Carsten Heinz)
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcblistingscore.code.tex
+ (D:\Programmi\MiKTeX\tex/latex/tcolorbox\tcblistingscore.code.tex
 Library (tcolorbox): 'tcblistingscore.code.tex' version '6.10.0'
-(C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcbprocessing.code.tex
+(D:\Programmi\MiKTeX\tex/latex/tcolorbox\tcbprocessing.code.tex
 Library (tcolorbox): 'tcbprocessing.code.tex' version '6.10.0'
 )
 \c@tcblisting=\count369
-)) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/listingsutf8\listingsutf8.sty
+)) (D:\Programmi\MiKTeX\tex/latex/listingsutf8\listingsutf8.sty
 Package: listingsutf8 2019-12-10 v1.5 Allow UTF-8 in listings input (HO)
-)) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcbexternal.code.tex
+)) (D:\Programmi\MiKTeX\tex/latex/tcolorbox\tcbexternal.code.tex
 Library (tcolorbox): 'tcbexternal.code.tex' version '6.10.0'
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcbmagazine.code.tex
+) (D:\Programmi\MiKTeX\tex/latex/tcolorbox\tcbmagazine.code.tex
 Library (tcolorbox): 'tcbmagazine.code.tex' version '6.10.0'
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcbvignette.code.tex
+) (D:\Programmi\MiKTeX\tex/latex/tcolorbox\tcbvignette.code.tex
 Library (tcolorbox): 'tcbvignette.code.tex' version '6.10.0'
-(C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibraryfadings.code.tex
+(D:\Programmi\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibraryfadings.code.tex
 File: tikzlibraryfadings.code.tex 2026-08-01 v3.1.12 (3.1.12)
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibraryfadings.code.tex
+ (D:\Programmi\MiKTeX\tex/generic/pgf/libraries\pgflibraryfadings.code.tex
 File: pgflibraryfadings.code.tex 2026-08-01 v3.1.12 (3.1.12)
-))) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcbposter.code.tex
+))) (D:\Programmi\MiKTeX\tex/latex/tcolorbox\tcbposter.code.tex
 Library (tcolorbox): 'tcbposter.code.tex' version '6.10.0'
-)) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
+)) (D:\Programmi\MiKTeX\tex/latex/base\fontenc.sty
 Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/universalis\universalis.sty
+) (D:\Programmi\MiKTeX\tex/latex/universalis\universalis.sty
 Package: universalis 2022/09/25 (Bob Tennent) Supports Universalis fonts for all LaTeX engines.
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifxetex.sty
+ (D:\Programmi\MiKTeX\tex/generic/iftex\ifxetex.sty
 Package: ifxetex 2019/10/25 v0.7 ifxetex legacy package. Use iftex instead.
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifluatex.sty
+) (D:\Programmi\MiKTeX\tex/generic/iftex\ifluatex.sty
 Package: ifluatex 2019/10/25 v1.5 ifluatex legacy package. Use iftex instead.
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/xkeyval\xkeyval.sty
+) (D:\Programmi\MiKTeX\tex/latex/xkeyval\xkeyval.sty
 Package: xkeyval 2022/06/16 v2.9 package option processing (HA)
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/xkeyval\xkeyval.tex (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/generic/xkeyval\xkvutils.tex
+ (D:\Programmi\MiKTeX\tex/generic/xkeyval\xkeyval.tex (D:\Programmi\MiKTeX\tex/generic/xkeyval\xkvutils.tex
 \XKV@toks=\toks47
 \XKV@tempa@toks=\toks48
 )
 \XKV@depth=\count370
 File: xkeyval.tex 2014/12/03 v2.7a key=value parser (HA)
-)) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/base\textcomp.sty
+)) (D:\Programmi\MiKTeX\tex/latex/base\textcomp.sty
 Package: textcomp 2024/04/24 v2.1b Standard LaTeX package
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
+) (D:\Programmi\MiKTeX\tex/latex/base\fontenc.sty
 Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/fontaxes\fontaxes.sty
+) (D:\Programmi\MiKTeX\tex/latex/fontaxes\fontaxes.sty
 Package: fontaxes 2026-01-02 v2.0.2 Font selection axes (deprecated)
 Applying: [2024-11-01] Use figureversions if present on input line 74.
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/figureversions\figureversions.sty
+ (D:\Programmi\MiKTeX\tex/latex/figureversions\figureversions.sty
 Package: figureversions 2025-04-29 v1.0.1 Figure versions
 )
 Already applied: [0000-00-00] Fall back to v1 on input line 76.
-)) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.sty
+)) (D:\Programmi\MiKTeX\tex/latex/caption\caption.sty
 Package: caption 2023/08/05 v3.6o Customizing captions (AR)
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty
+ (D:\Programmi\MiKTeX\tex/latex/caption\caption3.sty
 Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
 \caption@tempdima=\dimen326
 \captionmargin=\dimen327
@@ -1207,13 +1207,13 @@ Package caption Info: Standard document class detected.
 Package caption Info: hyperref package is loaded.
 Package caption Info: listings package is loaded.
 Package caption Info: wrapfig package is loaded.
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/caption\subcaption.sty
+) (D:\Programmi\MiKTeX\tex/latex/caption\subcaption.sty
 Package: subcaption 2023/07/28 v1.6b Sub-captions (AR)
 Package caption Info: New subtype `subfigure' on input line 238.
 \c@subfigure=\count373
 Package caption Info: New subtype `subtable' on input line 238.
 \c@subtable=\count374
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty
+) (D:\Programmi\MiKTeX\tex/latex/booktabs\booktabs.sty
 Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
 \heavyrulewidth=\dimen334
 \lightrulewidth=\dimen335
@@ -1232,9 +1232,9 @@ Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
 \@thisruleclass=\count377
 \@lastruleclass=\count378
 \@thisrulewidth=\dimen346
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/tools\tabularx.sty
+) (D:\Programmi\MiKTeX\tex/latex/tools\tabularx.sty
 Package: tabularx 2023/12/11 v2.12a `tabularx' package (DPC)
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty
+ (D:\Programmi\MiKTeX\tex/latex/tools\array.sty
 Package: array 2026/02/24 v2.7b Tabular extension package (FMi)
 \col@sep=\dimen347
 \ar@mcellbox=\box85
@@ -1251,13 +1251,13 @@ Package: array 2026/02/24 v2.7b Tabular extension package (FMi)
 \TX@delta=\dimen353
 \TX@cols=\count379
 \TX@ftn=\toks50
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/adjustbox\adjustbox.sty
+) (D:\Programmi\MiKTeX\tex/latex/adjustbox\adjustbox.sty
 Package: adjustbox 2025/02/26 v1.3c Adjusting TeX boxes (trim, clip, ...)
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/adjustbox\adjcalc.sty
+ (D:\Programmi\MiKTeX\tex/latex/adjustbox\adjcalc.sty
 Package: adjcalc 2012/05/16 v1.1 Provides advanced setlength with multiple back-ends (calc, etex, pgfmath)
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/adjustbox\trimclip.sty
+) (D:\Programmi\MiKTeX\tex/latex/adjustbox\trimclip.sty
 Package: trimclip 2025/02/21 v1.2a Trim and clip general TeX material
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/collectbox\collectbox.sty
+ (D:\Programmi\MiKTeX\tex/latex/collectbox\collectbox.sty
 Package: collectbox 2022/10/17 v0.4c Collect macro arguments as boxes
 \collectedbox=\box87
 )
@@ -1266,7 +1266,7 @@ Package: collectbox 2022/10/17 v0.4c Collect macro arguments as boxes
 \tc@urx=\dimen356
 \tc@ury=\dimen357
 Package trimclip Info: Using driver 'tc-pdftex.def'.
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/adjustbox\tc-pdftex.def
+ (D:\Programmi\MiKTeX\tex/latex/adjustbox\tc-pdftex.def
 File: tc-pdftex.def 2025/02/26 v2.3 Clipping driver for pdftex
 ))
 \adjbox@Width=\dimen358
@@ -1277,10 +1277,10 @@ File: tc-pdftex.def 2025/02/26 v2.3 Clipping driver for pdftex
 \adjbox@pheight=\dimen363
 \adjbox@pdepth=\dimen364
 \adjbox@ptotalheight=\dimen365
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/ifoddpage\ifoddpage.sty
+ (D:\Programmi\MiKTeX\tex/latex/ifoddpage\ifoddpage.sty
 Package: ifoddpage 2022/10/18 v1.2 Conditionals for odd/even page detection
 \c@checkoddpage=\count380
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/varwidth\varwidth.sty
+) (D:\Programmi\MiKTeX\tex/latex/varwidth\varwidth.sty
 Package: varwidth 2009/03/30 ver 0.92;  Variable-width minipages
 \@vwid@box=\box88
 \sift@deathcycles=\count381
@@ -1288,13 +1288,13 @@ Package: varwidth 2009/03/30 ver 0.92;  Variable-width minipages
 \@vwid@roff=\dimen367
 )
 ==> First Aid for varwidth.sty applied!
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/multirow\multirow.sty
+) (D:\Programmi\MiKTeX\tex/latex/multirow\multirow.sty
 Package: multirow 2024/11/12 v2.9 Span multiple rows of a table
 \multirow@colwidth=\skip73
 \multirow@cntb=\count382
 \multirow@dima=\skip74
 \bigstrutjot=\dimen368
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/tools\multicol.sty
+) (D:\Programmi\MiKTeX\tex/latex/tools\multicol.sty
 Package: multicol 2025/10/21 v2.0b multicolumn formatting (FMi)
 \c@tracingmulticols=\count383
 \mult@box=\box89
@@ -1364,7 +1364,7 @@ Package: multicol 2025/10/21 v2.0b multicolumn formatting (FMi)
 \colbreak@box=\box134
 \mc@col@check@num=\count392
 \g__mc_curr_col_int=\count393
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/matlab-prettifier\matlab-prettifier.sty
+) (D:\Programmi\MiKTeX\tex/latex/matlab-prettifier\matlab-prettifier.sty
 Package: matlab-prettifier 2014/06/19 v0.3 A package for prettyprinting Matlab source code
 \netBracketCount@mlpr=\count394
 \blkLvl@mlpr=\count395
@@ -1373,12 +1373,12 @@ Package: matlab-prettifier 2014/06/19 v0.3 A package for prettyprinting Matlab s
 \jayDepth@mlpr=\skip78
 \sectionRuleOffset@mlpr=\skip79
 \toks@mlpr=\toks51
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/lipsum\lipsum.sty
+) (D:\Programmi\MiKTeX\tex/latex/lipsum\lipsum.sty
 Package: lipsum 2021-09-20 v2.7 150 paragraphs of Lorem Ipsum dummy text
 \g__lipsum_par_int=\count397
 \l__lipsum_a_int=\count398
 \l__lipsum_b_int=\count399
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/lipsum\lipsum.ltd.tex)) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.sty
+ (D:\Programmi\MiKTeX\tex/latex/lipsum\lipsum.ltd.tex)) (D:\Programmi\MiKTeX\tex/latex/listings\lstlang1.sty
 File: lstlang1.sty 2025/11/14 1.11b listings language file
 )
 
@@ -1391,7 +1391,7 @@ Package hyperref Warning: Option `bookmarks' has already been used,
 
 Package hyperref Info: Option `colorlinks' set `true' on input line 85.
 LaTeX Font Info:    Trying to load font information for T1+UniversalisADFStd-LF on input line 92.
-(C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/universalis\t1universalisadfstd-lf.fd
+(D:\Programmi\MiKTeX\tex/latex/universalis\t1universalisadfstd-lf.fd
 File: T1UniversalisADFStd-LF.fd 2014/05/01 (autoinst) Font definitions for T1/UniversalisADFStd-LF.
 )
 LaTeX Font Info:    Font shape `T1/UniversalisADFStd-LF/m/n' will be
@@ -1425,7 +1425,7 @@ LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 92.
 LaTeX Font Info:    ... okay on input line 92.
 LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 92.
 LaTeX Font Info:    ... okay on input line 92.
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
+ (D:\Programmi\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
 \scratchcounter=\count400
 \scratchdimen=\dimen378
@@ -1438,10 +1438,10 @@ LaTeX Font Info:    ... okay on input line 92.
 \MPnumerator=\count404
 \makeMPintoPDFobject=\count405
 \everyMPtoPDFconversion=\toks53
-) (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-base.sty
+) (D:\Programmi\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
 Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.cfg
+ (D:\Programmi\MiKTeX\tex/latex/00miktex\epstopdf-sys.cfg
 File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 ))
 LaTeX Info: Redefining \it@ocap on input line 92.
@@ -1525,7 +1525,7 @@ LaTeX Font Info:    Font shape `T1/UniversalisADFStd-LF/m/n' will be
 (Font)              scaled to size 12.0pt on input line 94.
 [1
 
-{C:/Users/Lorenzo/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/Lorenzo/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/universalis/unvsl_sjpjw4.enc}]
+{C:/Users/Lorenzo/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{D:/Programmi/MiKTeX/fonts/enc/dvips/universalis/unvsl_sjpjw4.enc}]
 LaTeX Font Info:    Font shape `T1/UniversalisADFStd-LF/m/n' will be
 (Font)              scaled to size 20.74pt on input line 94.
 LaTeX Font Info:    Font shape `T1/UniversalisADFStd-LF/b/n' will be
@@ -1535,23 +1535,26 @@ LaTeX Font Info:    Font shape `T1/UniversalisADFStd-LF/b/n' will be
  (main.toc
 LaTeX Font Info:    Font shape `T1/UniversalisADFStd-LF/b/n' will be
 (Font)              scaled to size 10.95pt on input line 3.
- (C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg
+ (D:\Programmi\MiKTeX\tex/latex/microtype\mt-cmr.cfg
 File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman (RS)
 )
 pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.39 ...i dati sperimentali}{33}{subsection.3.2.3}
+l.39 ...i dati sperimentali}{34}{subsection.3.2.3}
                                                   % [1
 
-])
+]
+LaTeX Font Info:    Font shape `T1/UniversalisADFStd-LF/m/it' will be
+(Font)              scaled to size 10.95pt on input line 66.
+ [2])
 \tf@toc=\write6
 \openout6 = `main.toc'.
 
- (Capitoli/0-Richiami_di_elettrofisiologia.tex [2]
+ (Capitoli/0-Richiami_di_elettrofisiologia.tex [3]
 Capitolo 1.
 LaTeX Font Info:    Trying to load font information for TS1+UniversalisADFStd-LF on input line 5.
-(C:\Users\Lorenzo\AppData\Local\Programs\MiKTeX\tex/latex/universalis\ts1universalisadfstd-lf.fd
+(D:\Programmi\MiKTeX\tex/latex/universalis\ts1universalisadfstd-lf.fd
 File: TS1UniversalisADFStd-LF.fd 2014/05/01 (autoinst) Font definitions for TS1/UniversalisADFStd-LF.
 )
 LaTeX Font Info:    Font shape `TS1/UniversalisADFStd-LF/m/n' will be
@@ -1562,46 +1565,44 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             See the microtype manual for details.
 LaTeX Font Info:    Font shape `T1/UniversalisADFStd-LF/b/n' will be
 (Font)              scaled to size 17.28pt on input line 16.
-<immagini/neurone.png, id=324, 1156.32pt x 644.4075pt>
+<immagini/neurone.png, id=394, 1156.32pt x 644.4075pt>
 File: immagini/neurone.png Graphic file (type png)
 <use immagini/neurone.png>
 Package pdftex.def Info: immagini/neurone.png  used on input line 28.
 (pdftex.def)             Requested size: 310.50357pt x 173.03856pt.
- [3
+ [4
 
-{C:/Users/Lorenzo/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/universalis/unvsl_fe7xck.enc}]
-<immagini/potenzialedimembrana.png, id=332, 1146.2825pt x 513.92pt>
+{D:/Programmi/MiKTeX/fonts/enc/dvips/universalis/unvsl_fe7xck.enc}]
+<immagini/potenzialedimembrana.png, id=402, 1146.2825pt x 513.92pt>
 File: immagini/potenzialedimembrana.png Graphic file (type png)
 <use immagini/potenzialedimembrana.png>
 Package pdftex.def Info: immagini/potenzialedimembrana.png  used on input line 44.
 (pdftex.def)             Requested size: 332.68385pt x 149.1506pt.
- [4 <./immagini/neurone.png>] [5 <./immagini/potenzialedimembrana.png>]
+ [5 <./immagini/neurone.png>] [6 <./immagini/potenzialedimembrana.png>]
 LaTeX Font Info:    Font shape `T1/UniversalisADFStd-LF/m/n' will be
 (Font)              scaled to size 14.4pt on input line 93.
-LaTeX Font Info:    Font shape `T1/UniversalisADFStd-LF/m/it' will be
-(Font)              scaled to size 10.95pt on input line 106.
-<immagini/depolarizzazione.png, id=351, 726.715pt x 435.6275pt>
+<immagini/depolarizzazione.png, id=422, 726.715pt x 435.6275pt>
 File: immagini/depolarizzazione.png Graphic file (type png)
 <use immagini/depolarizzazione.png>
 Package pdftex.def Info: immagini/depolarizzazione.png  used on input line 110.
 (pdftex.def)             Requested size: 177.42868pt x 106.3541pt.
-<immagini/ripolarizzazione.png, id=352, 678.535pt x 501.875pt>
+<immagini/ripolarizzazione.png, id=423, 678.535pt x 501.875pt>
 File: immagini/ripolarizzazione.png Graphic file (type png)
 <use immagini/ripolarizzazione.png>
 Package pdftex.def Info: immagini/ripolarizzazione.png  used on input line 112.
 (pdftex.def)             Requested size: 155.25517pt x 114.8315pt.
- [6 <./immagini/depolarizzazione.png> <./immagini/ripolarizzazione.png>]
+ [7 <./immagini/depolarizzazione.png> <./immagini/ripolarizzazione.png>]
 Overfull \hbox (40.04181pt too wide) in paragraph at lines 127--144
  [][] 
  []
 
-<immagini/potenziale dazione.png, id=362, 1957.3125pt x 319.1925pt>
+<immagini/potenziale dazione.png, id=431, 1957.3125pt x 319.1925pt>
 File: immagini/potenziale dazione.png Graphic file (type png)
 <use immagini/potenziale dazione.png>
 Package pdftex.def Info: immagini/potenziale dazione.png  used on input line 163.
 (pdftex.def)             Requested size: 443.57848pt x 72.33635pt.
-[7]
-<immagini/porpagazionecontinua.png, id=368, 993.7125pt x 710.655pt>
+[8]
+<immagini/porpagazionecontinua.png, id=437, 993.7125pt x 710.655pt>
 File: immagini/porpagazionecontinua.png Graphic file (type png)
 <use immagini/porpagazionecontinua.png>
 Package pdftex.def Info: immagini/porpagazionecontinua.png  used on input line 179.
@@ -1610,19 +1611,19 @@ Package pdftex.def Info: immagini/porpagazionecontinua.png  used on input line 1
 
 LaTeX Warning: `!h' float specifier changed to `!ht'.
 
-[8 <./immagini/potenziale dazione.png>]
-<immagini/sinapsielettrica.png, id=375, 1158.3275pt x 483.8075pt>
+[9 <./immagini/potenziale dazione.png>]
+<immagini/sinapsielettrica.png, id=444, 1158.3275pt x 483.8075pt>
 File: immagini/sinapsielettrica.png Graphic file (type png)
 <use immagini/sinapsielettrica.png>
 Package pdftex.def Info: immagini/sinapsielettrica.png  used on input line 209.
 (pdftex.def)             Requested size: 354.86412pt x 148.2144pt.
- [9 <./immagini/porpagazionecontinua.png>]
-<immagini/sinapsichimica.png, id=382, 983.675pt x 600.2425pt>
+ [10 <./immagini/porpagazionecontinua.png>]
+<immagini/sinapsichimica.png, id=451, 983.675pt x 600.2425pt>
 File: immagini/sinapsichimica.png Graphic file (type png)
 <use immagini/sinapsichimica.png>
 Package pdftex.def Info: immagini/sinapsichimica.png  used on input line 226.
 (pdftex.def)             Requested size: 288.32329pt x 175.93428pt.
-<immagini/neurotrasmettitore.png, id=383, 682.55pt x 397.485pt>
+<immagini/neurotrasmettitore.png, id=452, 682.55pt x 397.485pt>
 File: immagini/neurotrasmettitore.png Graphic file (type png)
 <use immagini/neurotrasmettitore.png>
 Package pdftex.def Info: immagini/neurotrasmettitore.png  used on input line 227.
@@ -1631,13 +1632,13 @@ Package pdftex.def Info: immagini/neurotrasmettitore.png  used on input line 227
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
-[10 <./immagini/sinapsielettrica.png>] [11 <./immagini/sinapsichimica.png> <./immagini/neurotrasmettitore.png>]
-<immagini/eccitatoriinibitori.png, id=404, 1493.58pt x 839.135pt>
+[11 <./immagini/sinapsielettrica.png>] [12 <./immagini/sinapsichimica.png> <./immagini/neurotrasmettitore.png>]
+<immagini/eccitatoriinibitori.png, id=474, 1493.58pt x 839.135pt>
 File: immagini/eccitatoriinibitori.png Graphic file (type png)
 <use immagini/eccitatoriinibitori.png>
 Package pdftex.def Info: immagini/eccitatoriinibitori.png  used on input line 254.
 (pdftex.def)             Requested size: 310.50357pt x 174.44377pt.
-<immagini/integrazionepotenzialegraduato.png, id=405, 1979.395pt x 955.57pt>
+<immagini/integrazionepotenzialegraduato.png, id=475, 1979.395pt x 955.57pt>
 File: immagini/integrazionepotenzialegraduato.png Graphic file (type png)
 <use immagini/integrazionepotenzialegraduato.png>
 Package pdftex.def Info: immagini/integrazionepotenzialegraduato.png  used on input line 264.
@@ -1646,7 +1647,7 @@ Package pdftex.def Info: immagini/integrazionepotenzialegraduato.png  used on in
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
-<immagini/propagazionepsp.png, id=406, 1750.54pt x 497.86pt>
+<immagini/propagazionepsp.png, id=476, 1750.54pt x 497.86pt>
 File: immagini/propagazionepsp.png Graphic file (type png)
 <use immagini/propagazionepsp.png>
 Package pdftex.def Info: immagini/propagazionepsp.png  used on input line 269.
@@ -1659,9 +1660,9 @@ LaTeX Warning: `h' float specifier changed to `ht'.
 
 LaTeX Warning: `!h' float specifier changed to `!ht'.
 
-[12 <./immagini/eccitatoriinibitori.png>] [13 <./immagini/integrazionepotenzialegraduato.png> <./immagini/propagazionepsp.png>]) (Capitoli/1-Modelli_di_Encoding_e_Decoding_Neuronale.tex [14]
+[13 <./immagini/eccitatoriinibitori.png>] [14 <./immagini/integrazionepotenzialegraduato.png> <./immagini/propagazionepsp.png>]) (Capitoli/1-Modelli_di_Encoding_e_Decoding_Neuronale.tex [15]
 Capitolo 2.
-[15
+[16
 
 ]
 
@@ -1704,7 +1705,7 @@ LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <0.7> not available
 LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <0.5> not available
 (Font)              size <5> substituted on input line 30.
 
-<immagini/multitrial.png, id=431, 485.815pt x 291.0875pt>
+<immagini/multitrial.png, id=500, 485.815pt x 291.0875pt>
 File: immagini/multitrial.png Graphic file (type png)
 <use immagini/multitrial.png>
 Package pdftex.def Info: immagini/multitrial.png  used on input line 46.
@@ -1712,7 +1713,7 @@ Package pdftex.def Info: immagini/multitrial.png  used on input line 46.
 
 LaTeX Warning: `!h' float specifier changed to `!ht'.
 
-[16]
+[17]
 LaTeX Font Info:    Font shape `T1/UniversalisADFStd-LF/m/n' will be
 (Font)              scaled to size 8.0pt on input line 51.
 LaTeX Font Info:    Font shape `T1/UniversalisADFStd-LF/m/n' will be
@@ -1726,62 +1727,62 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 54.
 
-<immagini/rt1.png, id=444, 933.4875pt x 411.5375pt>
+<immagini/rt1.png, id=513, 933.4875pt x 411.5375pt>
 File: immagini/rt1.png Graphic file (type png)
 <use immagini/rt1.png>
 Package pdftex.def Info: immagini/rt1.png  used on input line 65.
 (pdftex.def)             Requested size: 221.78923pt x 97.77257pt.
-[17 <./immagini/multitrial.png> <./immagini/rt1.png>]
-<immagini/rt2.png, id=457, 273.27094pt x 173.14688pt>
+[18 <./immagini/multitrial.png> <./immagini/rt1.png>]
+<immagini/rt2.png, id=527, 273.27094pt x 173.14688pt>
 File: immagini/rt2.png Graphic file (type png)
 <use immagini/rt2.png>
 Package pdftex.def Info: immagini/rt2.png  used on input line 79.
 (pdftex.def)             Requested size: 221.78923pt x 140.52824pt.
-<immagini/rt3.png, id=458, 295.85532pt x 182.18062pt>
+<immagini/rt3.png, id=528, 295.85532pt x 182.18062pt>
 File: immagini/rt3.png Graphic file (type png)
 <use immagini/rt3.png>
 Package pdftex.def Info: immagini/rt3.png  used on input line 88.
 (pdftex.def)             Requested size: 221.78923pt x 136.57674pt.
- [18 <./immagini/rt2.png> <./immagini/rt3.png>]
-<immagini/rt4.png, id=474, 383.18156pt x 260.47313pt>
+ [19 <./immagini/rt2.png> <./immagini/rt3.png>]
+<immagini/rt4.png, id=543, 383.18156pt x 260.47313pt>
 File: immagini/rt4.png Graphic file (type png)
 <use immagini/rt4.png>
 Package pdftex.def Info: immagini/rt4.png  used on input line 95.
 (pdftex.def)             Requested size: 310.50357pt x 211.08144pt.
- [19 <./immagini/rt4.png>]
-<immagini/tuningintro.png, id=483, 454.69875pt x 170.13562pt>
+ [20 <./immagini/rt4.png>]
+<immagini/tuningintro.png, id=552, 454.69875pt x 170.13562pt>
 File: immagini/tuningintro.png Graphic file (type png)
 <use immagini/tuningintro.png>
 Package pdftex.def Info: immagini/tuningintro.png  used on input line 122.
 (pdftex.def)             Requested size: 266.14978pt x 99.58734pt.
-<immagini/esempiocurva1.png, id=484, 304.13625pt x 155.07938pt>
+<immagini/esempiocurva1.png, id=553, 304.13625pt x 155.07938pt>
 File: immagini/esempiocurva1.png Graphic file (type png)
 <use immagini/esempiocurva1.png>
 Package pdftex.def Info: immagini/esempiocurva1.png  used on input line 135.
 (pdftex.def)             Requested size: 221.78923pt x 113.0934pt.
- [20 <./immagini/tuningintro.png> <./immagini/esempiocurva1.png>]
-<immagini/esempiocurva2.png, id=498, 395.97937pt x 146.04562pt>
+ [21 <./immagini/tuningintro.png> <./immagini/esempiocurva1.png>]
+<immagini/esempiocurva2.png, id=567, 395.97937pt x 146.04562pt>
 File: immagini/esempiocurva2.png Graphic file (type png)
 <use immagini/esempiocurva2.png>
 Package pdftex.def Info: immagini/esempiocurva2.png  used on input line 144.
 (pdftex.def)             Requested size: 310.50357pt x 114.52126pt.
-<immagini/esempiocurva3.png, id=499, 288.3272pt x 148.30406pt>
+<immagini/esempiocurva3.png, id=568, 288.3272pt x 148.30406pt>
 File: immagini/esempiocurva3.png Graphic file (type png)
 <use immagini/esempiocurva3.png>
 Package pdftex.def Info: immagini/esempiocurva3.png  used on input line 153.
 (pdftex.def)             Requested size: 266.14978pt x 136.90302pt.
- [21 <./immagini/esempiocurva2.png> <./immagini/esempiocurva3.png>]
-<immagini/decodingneuronale.png, id=511, 430.60875pt x 160.34906pt>
+ [22 <./immagini/esempiocurva2.png> <./immagini/esempiocurva3.png>]
+<immagini/decodingneuronale.png, id=580, 430.60875pt x 160.34906pt>
 File: immagini/decodingneuronale.png Graphic file (type png)
 <use immagini/decodingneuronale.png>
 Package pdftex.def Info: immagini/decodingneuronale.png  used on input line 161.
 (pdftex.def)             Requested size: 310.50357pt x 115.6274pt.
-<immagini/esempiodecoding.png, id=512, 344.03531pt x 188.20313pt>
+<immagini/esempiodecoding.png, id=581, 344.03531pt x 188.20313pt>
 File: immagini/esempiodecoding.png Graphic file (type png)
 <use immagini/esempiodecoding.png>
 Package pdftex.def Info: immagini/esempiodecoding.png  used on input line 167.
 (pdftex.def)             Requested size: 266.14978pt x 145.59744pt.
-<immagini/daticomportamentali.png, id=513, 228.10219pt x 194.22563pt>
+<immagini/daticomportamentali.png, id=582, 228.10219pt x 194.22563pt>
 File: immagini/daticomportamentali.png Graphic file (type png)
 <use immagini/daticomportamentali.png>
 Package pdftex.def Info: immagini/daticomportamentali.png  used on input line 172.
@@ -1790,22 +1791,22 @@ Package pdftex.def Info: immagini/daticomportamentali.png  used on input line 17
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
-[22 <./immagini/decodingneuronale.png> <./immagini/esempiodecoding.png>] [23 <./immagini/daticomportamentali.png>] [24] [25]) (Capitoli/2-Modelli_a_1_compartimento.tex [26]
+[23 <./immagini/decodingneuronale.png> <./immagini/esempiodecoding.png>] [24 <./immagini/daticomportamentali.png>] [25] [26]) (Capitoli/2-Modelli_a_1_compartimento.tex [27]
 Capitolo 3.
 
 Overfull \hbox (13.24014pt too wide) in paragraph at lines 1--1
 |\T1/UniversalisADFStd-LF/b/n/20.74 (-20) 3. \T1/UniversalisADFStd-LF/b/n/24.88 (-20) In-tro-du-zio-ne ai mo-del-li elet-tri-ci di mem-
  []
 
-<immagini/pompeneurone.png, id=545, 295.1025pt x 218.31563pt>
+<immagini/pompeneurone.png, id=614, 295.1025pt x 218.31563pt>
 File: immagini/pompeneurone.png Graphic file (type png)
 <use immagini/pompeneurone.png>
 Package pdftex.def Info: immagini/pompeneurone.png  used on input line 6.
 (pdftex.def)             Requested size: 266.14978pt x 196.89864pt.
-[27
+[28
 
  <./immagini/pompeneurone.png>]
-<immagini/modellineurone.png, id=552, 338.01282pt x 222.07968pt>
+<immagini/modellineurone.png, id=621, 338.01282pt x 222.07968pt>
 File: immagini/modellineurone.png Graphic file (type png)
 <use immagini/modellineurone.png>
 Package pdftex.def Info: immagini/modellineurone.png  used on input line 38.
@@ -1815,25 +1816,25 @@ Underfull \hbox (badness 10000) in paragraph at lines 45--47
 
  []
 
-[28 <./immagini/modellineurone.png>]
-<immagini/causeneuronecorrente.png, id=560, 457.71pt x 216.05719pt>
+[29 <./immagini/modellineurone.png>]
+<immagini/causeneuronecorrente.png, id=629, 457.71pt x 216.05719pt>
 File: immagini/causeneuronecorrente.png Graphic file (type png)
 <use immagini/causeneuronecorrente.png>
 Package pdftex.def Info: immagini/causeneuronecorrente.png  used on input line 70.
 (pdftex.def)             Requested size: 221.78923pt x 104.69199pt.
- [29 <./immagini/causeneuronecorrente.png>]
-<immagini/modelloelettricoequivalente.png, id=569, 685.05937pt x 431.36156pt>
+ [30 <./immagini/causeneuronecorrente.png>]
+<immagini/modelloelettricoequivalente.png, id=639, 685.05937pt x 431.36156pt>
 File: immagini/modelloelettricoequivalente.png Graphic file (type png)
 <use immagini/modelloelettricoequivalente.png>
 Package pdftex.def Info: immagini/modelloelettricoequivalente.png  used on input line 92.
 (pdftex.def)             Requested size: 221.78923pt x 139.65111pt.
-<immagini/sottosoglia.png, id=570, 264.99pt x 183.68625pt>
+<immagini/sottosoglia.png, id=640, 264.99pt x 183.68625pt>
 File: immagini/sottosoglia.png Graphic file (type png)
 <use immagini/sottosoglia.png>
 Package pdftex.def Info: immagini/sottosoglia.png  used on input line 99.
 (pdftex.def)             Requested size: 177.42868pt x 122.99065pt.
- [30 <./immagini/modelloelettricoequivalente.png>]
-<immagini/circuitoequivalentesottosoglia.png, id=579, 404.26031pt x 235.63031pt>
+ [31 <./immagini/modelloelettricoequivalente.png>]
+<immagini/circuitoequivalentesottosoglia.png, id=648, 404.26031pt x 235.63031pt>
 File: immagini/circuitoequivalentesottosoglia.png Graphic file (type png)
 <use immagini/circuitoequivalentesottosoglia.png>
 Package pdftex.def Info: immagini/circuitoequivalentesottosoglia.png  used on input line 117.
@@ -1842,18 +1843,18 @@ Package pdftex.def Info: immagini/circuitoequivalentesottosoglia.png  used on in
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
-[31 <./immagini/sottosoglia.png>]
-<immagini/espara.png, id=589, 537.50812pt x 178.41656pt>
+[32 <./immagini/sottosoglia.png>]
+<immagini/espara.png, id=658, 537.50812pt x 178.41656pt>
 File: immagini/espara.png Graphic file (type png)
 <use immagini/espara.png>
 Package pdftex.def Info: immagini/espara.png  used on input line 124.
 (pdftex.def)             Requested size: 221.78923pt x 73.6195pt.
-<immagini/circuitoespara.png, id=590, 384.6872pt x 174.6525pt>
+<immagini/circuitoespara.png, id=659, 384.6872pt x 174.6525pt>
 File: immagini/circuitoespara.png Graphic file (type png)
 <use immagini/circuitoespara.png>
 Package pdftex.def Info: immagini/circuitoespara.png  used on input line 125.
 (pdftex.def)             Requested size: 221.78923pt x 100.69623pt.
-<immagini/spikeintegraespara.png, id=591, 569.12625pt x 237.88875pt>
+<immagini/spikeintegraespara.png, id=660, 569.12625pt x 237.88875pt>
 File: immagini/spikeintegraespara.png Graphic file (type png)
 <use immagini/spikeintegraespara.png>
 Package pdftex.def Info: immagini/spikeintegraespara.png  used on input line 140.
@@ -1862,12 +1863,12 @@ Package pdftex.def Info: immagini/spikeintegraespara.png  used on input line 140
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
-<immagini/datiintegraespara.png, id=592, 453.94594pt x 185.19188pt>
+<immagini/datiintegraespara.png, id=661, 453.94594pt x 185.19188pt>
 File: immagini/datiintegraespara.png Graphic file (type png)
 <use immagini/datiintegraespara.png>
 Package pdftex.def Info: immagini/datiintegraespara.png  used on input line 146.
 (pdftex.def)             Requested size: 310.50357pt x 126.6748pt.
-[32 <./immagini/circuitoequivalentesottosoglia.png> <./immagini/espara.png> <./immagini/circuitoespara.png>]
+[33 <./immagini/circuitoequivalentesottosoglia.png> <./immagini/espara.png> <./immagini/circuitoespara.png>]
 LaTeX Info: Symbol \textrightarrow not provided by
             font family UniversalisADFStd-LF in TS1 encoding.
             Default family used instead on input line 153.
@@ -1879,7 +1880,7 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `cmss' (encoding: TS1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-<immagini/circuitointegraesparacorretto.png, id=603, 421.575pt x 170.88844pt>
+<immagini/circuitointegraesparacorretto.png, id=672, 421.575pt x 170.88844pt>
 File: immagini/circuitointegraesparacorretto.png Graphic file (type png)
 <use immagini/circuitointegraesparacorretto.png>
 Package pdftex.def Info: immagini/circuitointegraesparacorretto.png  used on input line 163.
@@ -1888,19 +1889,19 @@ Package pdftex.def Info: immagini/circuitointegraesparacorretto.png  used on inp
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
-[33 <./immagini/spikeintegraespara.png> <./immagini/datiintegraespara.png>]
-<immagini/confrontodatiintegraespara.png, id=615, 362.85562pt x 178.41656pt>
+[34 <./immagini/spikeintegraespara.png> <./immagini/datiintegraespara.png>]
+<immagini/confrontodatiintegraespara.png, id=684, 362.85562pt x 178.41656pt>
 File: immagini/confrontodatiintegraespara.png Graphic file (type png)
 <use immagini/confrontodatiintegraespara.png>
 Package pdftex.def Info: immagini/confrontodatiintegraespara.png  used on input line 176.
 (pdftex.def)             Requested size: 266.14978pt x 130.86914pt.
-<immagini/tabellaintegraespara.png, id=616, 549.55313pt x 180.675pt>
+<immagini/tabellaintegraespara.png, id=685, 549.55313pt x 180.675pt>
 File: immagini/tabellaintegraespara.png Graphic file (type png)
 <use immagini/tabellaintegraespara.png>
 Package pdftex.def Info: immagini/tabellaintegraespara.png  used on input line 185.
 (pdftex.def)             Requested size: 310.50357pt x 102.08707pt.
- [34 <./immagini/circuitointegraesparacorretto.png> <./immagini/confrontodatiintegraespara.png> <./immagini/tabellaintegraespara.png>]
-<immagini/circuitohuxley.png, id=627, 414.79968pt x 268.75406pt>
+ [35 <./immagini/circuitointegraesparacorretto.png> <./immagini/confrontodatiintegraespara.png> <./immagini/tabellaintegraespara.png>]
+<immagini/circuitohuxley.png, id=696, 414.79968pt x 268.75406pt>
 File: immagini/circuitohuxley.png Graphic file (type png)
 <use immagini/circuitohuxley.png>
 Package pdftex.def Info: immagini/circuitohuxley.png  used on input line 193.
@@ -1908,8 +1909,8 @@ Package pdftex.def Info: immagini/circuitohuxley.png  used on input line 193.
 LaTeX Info: Symbol \textrightarrow not provided by
             font family UniversalisADFStd-LF in TS1 encoding.
             Default family used instead on input line 208.
- [35 <./immagini/circuitohuxley.png>]
-<immagini/voltageclamp.png, id=636, 369.63094pt x 210.7875pt>
+ [36 <./immagini/circuitohuxley.png>]
+<immagini/voltageclamp.png, id=706, 369.63094pt x 210.7875pt>
 File: immagini/voltageclamp.png Graphic file (type png)
 <use immagini/voltageclamp.png>
 Package pdftex.def Info: immagini/voltageclamp.png  used on input line 229.
@@ -1923,92 +1924,121 @@ Underfull \hbox (badness 10000) in paragraph at lines 236--237
 
  []
 
-[36] [37 <./immagini/voltageclamp.png>] [38] [39] [40] [41] [42] [43] [44]) (Capitoli/3-Modelli_di_propagazione_intracellulare_e_modelli_multicompartimentali.tex [45]
+[37] [38 <./immagini/voltageclamp.png>] [39] [40] [41] [42] [43] [44] [45]) (Capitoli/3-Modelli_di_propagazione_intracellulare_e_modelli_multicompartimentali.tex [46]
 Capitolo 4.
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `\\' on input line 2.
 
-[46
+[47
 
 ]
-<Immagini/propagazioneintracellulare.png, id=692, 441.14813pt x 142.28156pt>
+<Immagini/propagazioneintracellulare.png, id=761, 441.14813pt x 142.28156pt>
 File: Immagini/propagazioneintracellulare.png Graphic file (type png)
 <use Immagini/propagazioneintracellulare.png>
 Package pdftex.def Info: Immagini/propagazioneintracellulare.png  used on input line 42.
 (pdftex.def)             Requested size: 354.86412pt x 114.45717pt.
- [47 <./Immagini/propagazioneintracellulare.png>]
-<Immagini/bilanciocorrenti.png, id=704, 756.57657pt x 186.6975pt>
+ [48 <./Immagini/propagazioneintracellulare.png>]
+<Immagini/bilanciocorrenti.png, id=774, 756.57657pt x 186.6975pt>
 File: Immagini/bilanciocorrenti.png Graphic file (type png)
 <use Immagini/bilanciocorrenti.png>
 Package pdftex.def Info: Immagini/bilanciocorrenti.png  used on input line 75.
 (pdftex.def)             Requested size: 443.57848pt x 109.46115pt.
- [48 <./Immagini/bilanciocorrenti.png>] [49]
-<Immagini/condizioni_al_contorno.png, id=724, 201.75375pt x 125.71968pt>
+ [49 <./Immagini/bilanciocorrenti.png>] [50]
+<Immagini/condizioni_al_contorno.png, id=793, 201.75375pt x 125.71968pt>
 File: Immagini/condizioni_al_contorno.png Graphic file (type png)
 <use Immagini/condizioni_al_contorno.png>
 Package pdftex.def Info: Immagini/condizioni_al_contorno.png  used on input line 123.
 (pdftex.def)             Requested size: 221.78923pt x 138.20573pt.
-<Immagini/propagazione_passiva.png, id=725, 259.7203pt x 170.13562pt>
+<Immagini/propagazione_passiva.png, id=794, 259.7203pt x 170.13562pt>
 File: Immagini/propagazione_passiva.png Graphic file (type png)
 <use Immagini/propagazione_passiva.png>
 Package pdftex.def Info: Immagini/propagazione_passiva.png  used on input line 135.
 (pdftex.def)             Requested size: 221.78923pt x 145.28833pt.
- [50 <./Immagini/condizioni_al_contorno.png> <./Immagini/propagazione_passiva.png>] [51]
+ [51 <./Immagini/condizioni_al_contorno.png> <./Immagini/propagazione_passiva.png>] [52]
 Capitolo 5.
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `\\' on input line 156.
 
-[52
+[53
 
 ]
-<Immagini/modelli_multicompartimentali.png, id=749, 339.51843pt x 234.1247pt>
+<Immagini/modelli_multicompartimentali.png, id=818, 339.51843pt x 234.1247pt>
 File: Immagini/modelli_multicompartimentali.png Graphic file (type png)
 <use Immagini/modelli_multicompartimentali.png>
 Package pdftex.def Info: Immagini/modelli_multicompartimentali.png  used on input line 185.
 (pdftex.def)             Requested size: 221.78923pt x 152.94017pt.
-<Immagini/compartimenti.png, id=750, 315.42844pt x 231.11343pt>
+<Immagini/compartimenti.png, id=819, 315.42844pt x 231.11343pt>
 File: Immagini/compartimenti.png Graphic file (type png)
 <use Immagini/compartimenti.png>
 Package pdftex.def Info: Immagini/compartimenti.png  used on input line 192.
 (pdftex.def)             Requested size: 221.78923pt x 162.50476pt.
-<Immagini/3compartimenti.png, id=751, 487.06969pt x 55.70813pt>
+<Immagini/3compartimenti.png, id=820, 487.06969pt x 55.70813pt>
 File: Immagini/3compartimenti.png Graphic file (type png)
 <use Immagini/3compartimenti.png>
 Package pdftex.def Info: Immagini/3compartimenti.png  used on input line 197.
 (pdftex.def)             Requested size: 399.21791pt x 45.66054pt.
- [53 <./Immagini/modelli_multicompartimentali.png>]
-<Immagini/diramazioni.png, id=760, 304.88907pt x 53.44969pt>
+ [54 <./Immagini/modelli_multicompartimentali.png>]
+<Immagini/diramazioni.png, id=830, 304.88907pt x 53.44969pt>
 File: Immagini/diramazioni.png Graphic file (type png)
 <use Immagini/diramazioni.png>
 Package pdftex.def Info: Immagini/diramazioni.png  used on input line 215.
 (pdftex.def)             Requested size: 354.86412pt x 62.21289pt.
- [54 <./Immagini/compartimenti.png> <./Immagini/3compartimenti.png> <./Immagini/diramazioni.png>]
-<Immagini/cilindro.png, id=773, 315.42844pt x 111.41624pt>
+ [55 <./Immagini/compartimenti.png> <./Immagini/3compartimenti.png> <./Immagini/diramazioni.png>]
+<Immagini/cilindro.png, id=842, 315.42844pt x 111.41624pt>
 File: Immagini/cilindro.png Graphic file (type png)
 <use Immagini/cilindro.png>
 Package pdftex.def Info: Immagini/cilindro.png  used on input line 222.
 (pdftex.def)             Requested size: 221.78923pt x 78.34105pt.
-<Immagini/propagazionecontinua.png, id=774, 715.17188pt x 209.28188pt>
+<Immagini/propagazionecontinua.png, id=843, 715.17188pt x 209.28188pt>
 File: Immagini/propagazionecontinua.png Graphic file (type png)
 <use Immagini/propagazionecontinua.png>
 Package pdftex.def Info: Immagini/propagazionecontinua.png  used on input line 240.
 (pdftex.def)             Requested size: 443.57848pt x 129.80449pt.
-<Immagini/propagazionecontinua2.png, id=775, 668.4975pt x 243.91125pt>
+<Immagini/propagazionecontinua2.png, id=844, 668.4975pt x 243.91125pt>
 File: Immagini/propagazionecontinua2.png Graphic file (type png)
 <use Immagini/propagazionecontinua2.png>
 Package pdftex.def Info: Immagini/propagazionecontinua2.png  used on input line 246.
 (pdftex.def)             Requested size: 443.57848pt x 161.84909pt.
- [55 <./Immagini/cilindro.png> <./Immagini/propagazionecontinua.png>]
-<Immagini/propagazionesaltatoria.png, id=786, 469.00218pt x 159.59625pt>
+ [56 <./Immagini/cilindro.png> <./Immagini/propagazionecontinua.png>]
+<Immagini/propagazionesaltatoria.png, id=855, 469.00218pt x 159.59625pt>
 File: Immagini/propagazionesaltatoria.png Graphic file (type png)
 <use Immagini/propagazionesaltatoria.png>
 Package pdftex.def Info: Immagini/propagazionesaltatoria.png  used on input line 259.
 (pdftex.def)             Requested size: 354.86412pt x 120.7562pt.
- [56 <./Immagini/propagazionecontinua2.png> <./Immagini/propagazionesaltatoria.png>] [57]) (Capitoli/appendice.tex [58]
+ [57 <./Immagini/propagazionecontinua2.png> <./Immagini/propagazionesaltatoria.png>] [58]) (Capitoli/4-Reti_di_neuroni_e_applicazioni.tex [59]
+Capitolo 6.
+LaTeX Font Info:    Font shape `T1/UniversalisADFStd-LF/b/it' will be
+(Font)              scaled to size 10.95pt on input line 7.
+[60
+
+]
+<Immagini/reti_di_neuroni.png, id=889, 683.55376pt x 359.09157pt>
+File: Immagini/reti_di_neuroni.png Graphic file (type png)
+<use Immagini/reti_di_neuroni.png>
+Package pdftex.def Info: Immagini/reti_di_neuroni.png  used on input line 25.
+(pdftex.def)             Requested size: 354.86412pt x 186.42184pt.
+LaTeX Font Info:    Font shape `T1/UniversalisADFStd-LF/b/it' will be
+(Font)              scaled to size 17.28pt on input line 30.
+ [61 <./Immagini/reti_di_neuroni.png>]
+<Immagini/firing_model.png, id=899, 520.19344pt x 252.19218pt>
+File: Immagini/firing_model.png Graphic file (type png)
+<use Immagini/firing_model.png>
+Package pdftex.def Info: Immagini/firing_model.png  used on input line 51.
+(pdftex.def)             Requested size: 354.86412pt x 172.0387pt.
+ [62 <./Immagini/firing_model.png>] [63]
+Capitolo 7.
+[64
+
+] [65]
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `cmtt' (encoding: T1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+) (Capitoli/appendice.tex [66]
 Appendice A.
-) [59
+) [67
 
 ] (main.aux)
  ***********
@@ -2024,24 +2054,24 @@ LaTeX Font Warning: Size substitutions with differences
 LaTeX Warning: There were multiply-defined labels.
 
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 33092362022CD2B489484880B5C87B6B;13364.
+(rerunfilecheck)             Checksum: C298830AA969B24AB327568D1019B1A0;15925.
  )
 (\end occurred inside a group at level 1)
 
 ### simple group (level 1) entered at line 284 ({)
 ### bottom level 
 Here is how much of TeX's memory you used:
- 37457 strings out of 467392
- 779969 string characters out of 5404667
- 1486735 words of memory out of 5000000
- 65349 multiletter control sequences out of 15000+600000
- 715037 words of font info for 475 fonts, out of 8000000 for 9000
+ 37607 strings out of 467392
+ 770788 string characters out of 5417708
+ 1486734 words of memory out of 5000000
+ 65389 multiletter control sequences out of 15000+600000
+ 726805 words of font info for 526 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 106i,21n,118p,1088b,674s stack positions out of 10000i,1000n,20000p,200000b,200000s
- <C:\Users\Lorenzo\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcss1095.pk><C:/Users/Lorenzo/AppData/Local/Programs/MiKTeX/fonts/type1/arkandis/universalis/UniversalisADFStd-Bold.pfb><C:/Users/Lorenzo/AppData/Local/Programs/MiKTeX/fonts/type1/arkandis/universalis/UniversalisADFStd-Italic.pfb><C:/Users/Lorenzo/AppData/Local/Programs/MiKTeX/fonts/type1/arkandis/universalis/UniversalisADFStd-Regular.pfb><C:/Users/Lorenzo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/Lorenzo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cmextra/cmex8.pfb><C:/Users/Lorenzo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/Lorenzo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users/Lorenzo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/Lorenzo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/Lorenzo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/Lorenzo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/Lorenzo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Users/Lorenzo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/Lorenzo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/Lorenzo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy6.pfb><C:/Users/Lorenzo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb>
-Output written on main.pdf (60 pages, 14187788 bytes).
+ 106i,21n,118p,1091b,780s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ <C:\Users\Lorenzo\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1095.pk> <C:\Users\Lorenzo\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcss1095.pk><D:/Programmi/MiKTeX/fonts/type1/arkandis/universalis/UniversalisADFStd-Bold.pfb><D:/Programmi/MiKTeX/fonts/type1/arkandis/universalis/UniversalisADFStd-BoldItalic.pfb><D:/Programmi/MiKTeX/fonts/type1/arkandis/universalis/UniversalisADFStd-Italic.pfb><D:/Programmi/MiKTeX/fonts/type1/arkandis/universalis/UniversalisADFStd-Regular.pfb><D:/Programmi/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><D:/Programmi/MiKTeX/fonts/type1/public/amsfonts/cmextra/cmex8.pfb><D:/Programmi/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><D:/Programmi/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><D:/Programmi/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb><D:/Programmi/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><D:/Programmi/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><D:/Programmi/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><D:/Programmi/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><D:/Programmi/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><D:/Programmi/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><D:/Programmi/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy6.pfb><D:/Programmi/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb>
+Output written on main.pdf (68 pages, 14343257 bytes).
 PDF statistics:
- 944 PDF objects out of 1000 (max. 8388607)
- 249 named destinations out of 1000 (max. 500000)
- 110404 words of extra memory for PDF output out of 128383 (max. 10000000)
+ 1094 PDF objects out of 1200 (max. 8388607)
+ 282 named destinations out of 1000 (max. 500000)
+ 123318 words of extra memory for PDF output out of 128383 (max. 10000000)
 

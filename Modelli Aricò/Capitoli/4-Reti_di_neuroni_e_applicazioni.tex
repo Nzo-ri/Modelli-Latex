@@ -1,0 +1,126 @@
+\chapter{Reti di neuroni}
+
+\section{Complessità nei modelli di neurone}
+I modelli di neurone possono essere ordinati secondo una complessità crescente:
+
+\begin{enumerate}
+    \item \textbf{Modello integra e spara (\textit{Integrate \& Fire}):} è un modello elettrico semplificato rappresentato da un circuito $RC$ (con corrente in ingresso $I(t)$, capacità $C$, resistenza $R$, potenziale $V$, periodo refrattario $t_{\text{ref}}$ e treno di impulsi in uscita $\sum \delta(t - t_i)$). Il potenziale $V$ si integra nel tempo fino a raggiungere una soglia, generando uno \textit{spike}. È semplice e analitico, ma poco biologico.
+    \item \textbf{Modello di Hodgkin e Huxley:} descrive dinamicamente la variazione dei canali ionici ($\text{Na}^+$, $\text{K}^+$). Risulta molto fedele alla fisiologia, ma è più complesso e richiede una risoluzione di tipo numerico.
+    \item \textbf{Modelli a più compartimenti:} il neurone viene suddiviso in segmenti (compartimenti), ciascuno dotato del proprio potenziale e dei propri canali. Questo approccio tiene conto della geometria e della propagazione locale, ma non ammette soluzione analitica e necessita di risoluzione numerica.
+    \item \textbf{Reti di neuroni:} costituiscono un insieme di più neuroni interconnessi, in cui ogni singolo neurone può essere modellato tramite uno dei modelli precedenti. Estendono il modello alla scala di rete cerebrale, comportando una complessità enorme.
+\end{enumerate}
+
+\section{Organizzazione e connessioni cerebrali}
+Nel cervello umano sono presenti circa 86 miliardi di neuroni e tra $10^{13}$ e $10^{15}$ sinapsi. Le fibre nervose sono costituite dagli assoni e dalle loro guaine mieliniche, e mettono in comunicazione tra loro i neuroni andando a formare delle reti o circuiti. Le reti neurali biologiche sono dunque strutture complesse, tridimensionali e fisicamente connesse, attraverso cui avviene il flusso di informazione.
+
+L'interazione tra neuroni nella rete biologica si fonda su quattro principi chiave (rielaborati da Roy, Jaiswal \& Panda, \textit{Nature} 575, 2019):
+\begin{enumerate}
+    \item \textbf{Connettività massiva:} ogni neurone è collegato in media a circa 10.000 altri neuroni; il calcolo è distribuito e avviene in parallelo.
+    \item \textbf{Codifica a impulsi:} conta quando e dove arrivano gli \textit{spike}; l'informazione viene scambiata in modo efficiente e con poca energia.
+    \item \textbf{Pochi mattoni, ripetuti:} neuroni e sinapsi seguono pochi schemi di base universali, replicati e combinati.
+    \item \textbf{Elaborazione gerarchica:} come avviene nella corteccia visiva, dove l'area V1 coglie i bordi, V2 i contorni e V4 forme e colori.
+\end{enumerate}
+
+\begin{figure}
+    \includegraphics[width=0.8\textwidth]{Immagini/reti_di_neuroni.png}
+\end{figure}
+
+Spostandoci dal singolo neurone alla rete di neuroni passiamo dal \textit{coding} (il legame stimolo-risposta) alla rete neurale biologica intesa come sistema computazionale, che ispira paradigmi come il \textit{deep learning} e l'intelligenza artificiale generativa. Si pone quindi la questione di come sia possibile interconnettere i modelli di neuroni già visti.
+
+\section{Modelli elettrici (\textit{spiking models})}
+Esistono tre modelli principali di neurone che possono essere interconnessi in rete, collocati lungo uno spettro che va da un maggiore dettaglio biofisico a una maggiore leggerezza computazionale:
+\begin{itemize}
+    \item \textbf{Hodgkin-Huxley:} descrive i canali ionici della membrana ($\text{Na}^+$, $\text{K}^+$) mediante 4 equazioni differenziali. È molto accurato ma computazionalmente molto costoso.
+    \item \textbf{Izhikevich:} utilizza 2 equazioni più una condizione di \textit{reset}; riproduce gran parte dei pattern di scarica del modello di Hodgkin-Huxley, rappresentando un buon compromesso.
+    \item \textbf{Integra-e-spara:} si basa su 1 equazione più una soglia; il neurone integra l'input e «spara» quando supera la soglia. È semplice ma meno accurato.
+\end{itemize}
+
+L'interconnessione dei modelli \textit{spiking} presenta tuttavia diversi limiti:
+\begin{itemize}
+    \item \textbf{Scala temporale fine:} richiede passi di simulazione di $1\text{ ms}$ o meno (riferito alle equazioni differenziali dei modelli).
+    \item \textbf{Molti parametri:} risultano difficili da calibrare sui dati reali.
+    \item \textbf{Costo computazionale alto:} particolarmente elevato nei modelli più dettagliati.
+    \item \textbf{Nessuna stocasticità:} ignorano la variabilità spontanea del neurone.
+    \item \textbf{Difficile generalizzare:} trattandosi di un sistema sensibile, le medie calcolate su molti \textit{trial} risultano poco significative.
+\end{itemize}
+
+\section{Modelli di encoding/decoding (\textit{firing models})}
+I modelli basati sul \textit{firing rate} descrivono il singolo neurone come un blocco che riceve un \textit{input rate} $u(t)$ — ovvero la frequenza con cui arrivano gli stimoli al neurone — lo trasforma in una risposta e produce un \textit{output rate} $v(t)$, cioè quanti \textit{spike} al secondo vengono generati. Quando si considerano più neuroni interconnessi in una rete, $u(t)$ e $v(t)$ diventano vettori che rappresentano rispettivamente gli input provenienti da più sorgenti e le risposte di più neuroni.
+
+\begin{figure}
+    \includegraphics[width=0.8\textwidth]{Immagini/firing_model.png}
+\end{figure}
+
+I punti di forza di questi modelli includono:
+\begin{itemize}
+    \item Sono semplici e computazionalmente leggeri.
+    \item Richiedono una scala temporale meno fine.
+    \item Sono stocastici: un solo modello rappresenta un'intera famiglia di neuroni, consentendo di costruire reti più semplici.
+    \item Le uscite si possono mediare su molti \textit{trial}.
+\end{itemize}
+
+D'altra parte, i modelli \textit{firing} presentano limiti rilevanti:
+\begin{itemize}
+    \item \textbf{Ignorano il sincronismo e perdono il timing preciso degli spike:} usano solo la frequenza media degli input, mentre il neurone risponde anche a quando gli \textit{spike} arrivano insieme. Sono quindi accurati solo con input non correlati; in presenza di attività sincrona o ritmica la previsione perde accuratezza ed è errata.
+    \item \textbf{Ignorano i meccanismi fisiologici:} non descrivono come nasce il potenziale d'azione, né modellano la refrattarietà o i canali ionici di membrana, limitandosi alla sola relazione input-output.
+\end{itemize}
+
+Pertanto, questi modelli sono adatti ad analisi medie, allo studio dei modelli di popolazioni neuronali e alle neuroscienze computazionali (ad esempio per valutare come risponde un'area del cervello a uno stimolo, il comportamento globale delle reti neurali o la decodifica del significato dell'attività neurale), mentre non sono indicati per spiegare i dettagli biofisici del funzionamento del singolo neurone.
+
+\chapter{Applicazioni}
+
+\section{Biomimetic Spiking Neural Networks}
+Una rete neurale biomimetica basata su \textit{spiking models} è un sistema artificiale costruito in analogia con il sistema nervoso, che simula nel dettaglio neuroni, sinapsi e plasticità. Può essere basata sul modello integra-e-spara, su quello di Hodgkin e Huxley oppure su versioni che ne combinano i benefici, come il modello di Izhikevich.
+Viene realizzata mediante computazioni effettuate su un calcolatore (approccio software) oppure su hardware dedicato, come i \textit{Field Programmable Gate Arrays} (FPGA). In futuro, tali sistemi potranno servire a sostituire regioni cerebrali danneggiate, riproducendo i dati fisiologici e fornendo il pattern di stimolazione corretto per il cervello al fine di ripristinare la funzione desiderata.
+
+\section{Neuroprostetica}
+La neuroprostetica ha come finalità quella di progettare e sviluppare dispositivi in grado di sostituire una funzione motoria, cognitiva o sensoriale danneggiata a seguito di un evento traumatico o patologico. Questi dispositivi possono interfacciarsi direttamente con i nervi o con il cervello dei soggetti, avvalendosi:
+\begin{itemize}
+    \item della decodifica del segnale cerebrale per convertire le intenzioni del soggetto in azioni (\textbf{protesi in output});
+    \item della misura dei segnali fisici per convertirli in percezioni (\textbf{protesi in input}).
+\end{itemize}
+
+\subsection{Neuroprotesi sensoriali}
+\begin{itemize}
+    \item \textbf{Neuroprotesi uditive:} la più comune è l'impianto cocleare, utilizzato per chi presenta danni all'orecchio interno. Il suo funzionamento si articola in tre fasi: un ricevitore interno riceve i segnali da una trasmittente esterna (ad esempio un microfono posizionato dietro l'orecchio); questi segnali vengono convertiti in impulsi elettrici; infine, gli impulsi stimolano direttamente il nervo acustico (nella coclea), bypassando le cellule ciliate danneggiate. Il dispositivo trasforma così i suoni in stimolazioni nervose che il cervello interpreta come «suono».
+    \item \textbf{Neuroprotesi visive:} vengono utilizzate per ripristinare la vista in pazienti affetti da patologie quali la degenerazione maculare o la retinite pigmentosa. Esistono due strategie principali: la stimolazione della retina residua (se ancora funzionale) oppure la stimolazione diretta della corteccia visiva (V1). In questo secondo caso, una matrice di microelettrodi impiantata nelle cellule della corteccia visiva riceve segnali codificati (ad esempio da una videocamera) tramite un ricevitore e li trasforma in stimoli elettrici localizzati, che vengono percepiti dal paziente come flash o forme semplici.
+\end{itemize}
+
+\subsection{Neuroprotesi motorie}
+\begin{itemize}
+    \item \textbf{Sistema FES (\textit{Functional Electrical Stimulation}):} ha l'obiettivo di riattivare i muscoli paralizzati (ad esempio in un sistema per la presa della mano) stimolando direttamente i nervi periferici o i muscoli stessi. I componenti principali includono elettrodi impiantabili connessi ai muscoli tramite connettori in linea, uno stimolatore ricevitore impiantabile controllato da un'unità esterna, una bobina (\textit{coil}) di accoppiamento/trasmissione e un controller sulla spalla per trasferire energia e comandi, oltre a un elettrodo per il feedback sensoriale. L'intero sistema è programmato da un PC esterno attraverso un modulo di interfaccia. In questo approccio il cervello non è direttamente coinvolto, poiché si sfrutta l'attività muscolare residua.
+    \item \textbf{Interfaccia cervello-computer (BCI) con protesi robotica:} costituisce una forma avanzata di \textit{Brain-Machine Interface} (BMI) che ha l'obiettivo di controllare direttamente un arto robotico con il pensiero. Il funzionamento prevede che matrici di microelettrodi impiantati nella corteccia motoria leggano i segnali neuronali; i segnali multicanale elaborati vengono trasmessi in modalità wireless (via telemetria) e decodificati; una rete neurale o un algoritmo elabora quindi l'attività neurale per calcolare la traiettoria tridimensionale ($X, Y, Z$) del movimento; il comando viene infine inviato in tempo reale a una protesi robotica (ad esempio un braccio). È inoltre possibile integrare un feedback visivo e tattile per chiudere il ciclo di controllo.
+\end{itemize}
+
+\section{Neurorobotica}
+La neurorobotica si occupa di:
+\begin{itemize}
+    \item Collegare il cervello (o il sistema nervoso periferico) a dispositivi robotici.
+    \item Sviluppare sistemi che decodificano segnali cerebrali o muscolari per controllare attuatori.
+    \item Restituire feedback sensoriali al soggetto per chiudere il loop percezione-azione.
+\end{itemize}
+
+Il controllo delle protesi può avvenire tramite diverse modalità:
+\begin{itemize}
+    \item Interfacce neurali invasive (microelettrodi impiantati nel cervello).
+    \item Interfacce muscolari o nervose (elettromiografia — EMG).
+    \item Tecnologie non invasive (ad esempio l'elettroencefalografia — EEG, caratterizzata però da una minore precisione).
+\end{itemize}
+
+\section{Cervello artificiale: The Human Brain Project}
+\textit{The Human Brain Project} (\url{https://www.humanbrainproject.eu}) ha l'obiettivo di creare un modello computerizzato del cervello umano integrando neuroscienze, supercalcolo, intelligenza artificiale e robotica. La piattaforma si articola su due livelli principali:
+\begin{enumerate}
+    \item \textbf{Moduli di simulazione:} simulatori neurali come NEST e Arbor vengono utilizzati per modellare l'attività delle reti neurali biologiche, sia su larga scala sia a livello di singolo neurone, simulando ciascuno un aspetto specifico (ad esempio sinapsi, plasticità, connettività eccitatoria e inibitoria).
+    \item \textbf{Modellazione anatomica del cervello:} strumenti per visualizzare e manipolare il cervello in 3D che permettono di integrare dati strutturali e funzionali provenienti da diverse fonti, come la risonanza magnetica (MRI) e l'istologia.
+\end{enumerate}
+
+Le principali applicazioni di questo approccio comprendono lo studio di patologie neurologiche come epilessia, Alzheimer e Parkinson, lo sviluppo di protesi cerebrali, la costruzione di interfacce cervello-computer e la simulazione di esperimenti neuroscientifici su supercomputer prima di eseguirli \textit{in vivo}.
+
+\section{Reti neurali artificiali}
+Le reti neurali artificiali bioispirate cercano di imitare la struttura e la funzione delle reti neurali biologiche e sono alla base dell'Intelligenza Artificiale moderna, in particolare per il riconoscimento di immagini, voce e linguaggio.
+
+Il parallelismo tra la rete neurale biologica e la rete neurale artificiale (rielaborato da Roy, Jaiswal \& Panda, \textit{Nature} 575, 2019) si basa sul trasferimento dei principi organizzativi del cervello ai modelli computazionali:
+\begin{itemize}
+    \item La rete biologica è densamente connessa (circa 10.000 connessioni per neurone), comunica tramite impulsi (\textit{spike}), è composta da unità elementari ripetute (neuroni e sinapsi) ed è organizzata secondo una gerarchia funzionale ($\text{V1} \rightarrow \text{V2} \rightarrow \text{V4}$ nella corteccia visiva).
+    \item Questa architettura ispira la struttura a strati nascosti delle reti neurali artificiali: ad esempio, in un compito di classificazione di un'immagine in ingresso, i pixel in ingresso vengono elaborati attraverso strati successivi che estraggono prima i bordi (come V1), poi i contorni (come V2) e infine le forme (come V4), fino a produrre la predizione finale (come distinguere tra cane e gatto).
+\end{itemize}
