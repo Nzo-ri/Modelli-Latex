@@ -1,3 +1,5 @@
+% !TEX program = pdflatex
+% !TEX options = -synctex=1 -interaction=nonstopmode -file-line-error -jobname=Modelli_Arico "%DOC%"
 \documentclass[11pt]{report}
 \usepackage{graphicx} % Required for inserting images
 \usepackage[italian]{babel} %use this package for a thesis written in Italian
@@ -27,6 +29,10 @@
 \usepackage{titlesec}
 \usepackage[most]{tcolorbox}
 \usepackage{xcolor}
+\usepackage{amsmath}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
 \usepackage[T1]{fontenc} % higher quality font encoding
 \usepackage[sfdefault]{universalis}
 
@@ -98,6 +104,6 @@
 \input{Capitoli/2-Modelli_a_1_compartimento.tex}
 \input{Capitoli/3-Modelli_di_propagazione_intracellulare_e_modelli_multicompartimentali.tex}
 \input{Capitoli/4-Reti_di_neuroni_e_applicazioni.tex}
-\input{Capitoli/appendice}
+%\input{Capitoli/appendice}
 
 \end{document}

@@ -86,12 +86,26 @@ La neuroprostetica ha come finalità quella di progettare e sviluppare dispositi
     \item \textbf{Neuroprotesi visive:} vengono utilizzate per ripristinare la vista in pazienti affetti da patologie quali la degenerazione maculare o la retinite pigmentosa. Esistono due strategie principali: la stimolazione della retina residua (se ancora funzionale) oppure la stimolazione diretta della corteccia visiva (V1). In questo secondo caso, una matrice di microelettrodi impiantata nelle cellule della corteccia visiva riceve segnali codificati (ad esempio da una videocamera) tramite un ricevitore e li trasforma in stimoli elettrici localizzati, che vengono percepiti dal paziente come flash o forme semplici.
 \end{itemize}
 
+\begin{figure}[!htb]
+    \centering
+    \includegraphics[]{immagini/neuroprotesi.png}
+    \caption{}
+    \label{fig:neuroprotesi}
+\end{figure}
+
+
 \subsection{Neuroprotesi motorie}
 \begin{itemize}
     \item \textbf{Sistema FES (\textit{Functional Electrical Stimulation}):} ha l'obiettivo di riattivare i muscoli paralizzati (ad esempio in un sistema per la presa della mano) stimolando direttamente i nervi periferici o i muscoli stessi. I componenti principali includono elettrodi impiantabili connessi ai muscoli tramite connettori in linea, uno stimolatore ricevitore impiantabile controllato da un'unità esterna, una bobina (\textit{coil}) di accoppiamento/trasmissione e un controller sulla spalla per trasferire energia e comandi, oltre a un elettrodo per il feedback sensoriale. L'intero sistema è programmato da un PC esterno attraverso un modulo di interfaccia. In questo approccio il cervello non è direttamente coinvolto, poiché si sfrutta l'attività muscolare residua.
     \item \textbf{Interfaccia cervello-computer (BCI) con protesi robotica:} costituisce una forma avanzata di \textit{Brain-Machine Interface} (BMI) che ha l'obiettivo di controllare direttamente un arto robotico con il pensiero. Il funzionamento prevede che matrici di microelettrodi impiantati nella corteccia motoria leggano i segnali neuronali; i segnali multicanale elaborati vengono trasmessi in modalità wireless (via telemetria) e decodificati; una rete neurale o un algoritmo elabora quindi l'attività neurale per calcolare la traiettoria tridimensionale ($X, Y, Z$) del movimento; il comando viene infine inviato in tempo reale a una protesi robotica (ad esempio un braccio). È inoltre possibile integrare un feedback visivo e tattile per chiudere il ciclo di controllo.
 \end{itemize}
-
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.5\linewidth]{immagini/neuroprotesimotrie.png}
+    \caption{}
+    \label{fig:neuroprotesimotorie}
+\end{figure}
+\newpage
 \section{Neurorobotica}
 La neurorobotica si occupa di:
 \begin{itemize}
@@ -113,6 +127,12 @@ Il controllo delle protesi può avvenire tramite diverse modalità:
     \item \textbf{Moduli di simulazione:} simulatori neurali come NEST e Arbor vengono utilizzati per modellare l'attività delle reti neurali biologiche, sia su larga scala sia a livello di singolo neurone, simulando ciascuno un aspetto specifico (ad esempio sinapsi, plasticità, connettività eccitatoria e inibitoria).
     \item \textbf{Modellazione anatomica del cervello:} strumenti per visualizzare e manipolare il cervello in 3D che permettono di integrare dati strutturali e funzionali provenienti da diverse fonti, come la risonanza magnetica (MRI) e l'istologia.
 \end{enumerate}
+\begin{figure}[!htb]
+    \centering
+    \includegraphics[width=1\linewidth]{immagini/retineurali.png}
+    \caption{}
+    \label{fig:retineurali}
+\end{figure}
 
 Le principali applicazioni di questo approccio comprendono lo studio di patologie neurologiche come epilessia, Alzheimer e Parkinson, lo sviluppo di protesi cerebrali, la costruzione di interfacce cervello-computer e la simulazione di esperimenti neuroscientifici su supercomputer prima di eseguirli \textit{in vivo}.
 

@@ -219,30 +219,173 @@ dove $\alpha_n$ e $\beta_n$ sono i tassi voltaggio-dipendenti di apertura e chiu
     \item Se $\alpha_n(V) \gg \beta_n(V)$, $n$ aumenta $\rightarrow$ più canali si aprono
     \item Se $\beta_n(V) \gg \alpha_n(V)$, $n$ diminuisce $\rightarrow$ più canali si chiudono
 \end{itemize}
-Per il sodio, il canale possiede un meccanismo combinato di attivazione e inattivazione, per cui la probabilità di apertura è $P_{Na} = m^3 h$. Le variabili $m$ (attivazione) e $h$ (inattivazione) seguono equazioni differenziali del primo ordine analoghe a quella di $n$.
+Dividendo tutto per $\alpha_n(V) + \beta_n(V)$ otteniamo:
+\begin{equation}
+    \underbrace{\frac{1}{\alpha_n(V) + \beta_n(V)}}_{\tau_n(V)} \frac{dn}{dt} = \frac{\alpha_n(V)(1-n) - \beta_n(V)n}{\alpha_n(V) + \beta_n(V)} = \underbrace{\frac{\alpha_n(V)}{\alpha_n(V) + \beta_n(V)}}_{n_\infty(V)} - n,
+\end{equation}
+Otteniamo quindi:
+\begin{equation}
+    \tau_n(V) \frac{dn}{dt} = n_\infty(V) - n,
+\end{equation}
+dove $n_\infty(V)$ è il valore di equilibrio della variabile di attivazione n, e $\tau_n(V)$ è la costante di tempo che descrive quanto velocemente n si avvicina al suo valore di equilibrio. Questa equazione ha la soluzione esponenziale: $n(t)=n_\infty+(n_0-n_\infty)e^{-t/\tau_n}$.
+Si ricava quindi $\alpha_n(V) + \beta_n(V)$ mediante fitting sui dati sperimentali (attraverso la tecnica del voltage clamp). Calcoliamo le costanti di tempo $\tau_n(V)$ e i valori di equilibrio $n_\infty(V)$, e da questi ricaviamo $\alpha_n(V)$ e $\beta_n(V)$:
+\begin{equation}
+    \begin{cases}
+        \alpha_n(V) = \frac{n_\infty(V)}{\tau_n(V)}\\
+        \beta_n(V) = \frac{1-n_\infty(V)}{\tau_n(V)}
+    \end{cases}
+\end{equation}
+
 \subsection{Voltage Clamp}
 Per effettuare il fitting, occorrere misurare l’ampiezza della corrente di K+ che fluisce attraverso la membrana a diversi livelli del potenziale di membrana V. \\
 \textbf{Problema}: La corrente che fluisce attraverso la membrana fa cambiare il potenziale di membrana e di conseguenza la conduttanza della membrana. $g_K$  si modifica sia al variare del potenziale di membrana che nel tempo. \\
 \textbf{Soluzione}: bloccare (clamp) il potenziale di membrana ad un valore costante nel tempo e registrare le correnti ioniche transmembranarie generate. Studiare la dipendenza di gK  (V, t) dal solo tempo (bloccando V).
+
 \begin{figure}[h]
     \centering
     \includegraphics[width=0.8\linewidth]{immagini/voltageclamp.png}
     \caption{Esempio di esperimento di voltage clamp}
 \end{figure}
-La funzione fondamentale del circuito di blocco del voltaggio è quella di impedire la mutua interazione fra apertura e chiusura dei canali ionici voltaggio-dipendenti (conduttanza) e potenziale di membranai: il potenziale di membrana viene misurato istante per istante e confrontato con il valore di riferimento (command voltage) iene iniettata corrente sufficiente a compensare le variazioni e mantenere $V_m$ costante Si misura la $I$ nel tempo, ottendendo $g_m$ nel tempo. Possiamo dividere i vari passi del processo: 
+\noindent La funzione fondamentale del circuito di blocco del voltaggio è quella di impedire la mutua interazione fra apertura e chiusura dei canali ionici voltaggio-dipendenti (conduttanza) e potenziale di membranai: il potenziale di membrana viene misurato istante per istante e confrontato con il valore di riferimento (command voltage) iene iniettata corrente sufficiente a compensare le variazioni e mantenere $V_m$ costante Si misura la $I$ nel tempo, ottendendo $g_m$ nel tempo. Possiamo dividere i vari passi del processo: 
 \begin{enumerate}
     \item Misura del potenziale di membrana ($V_m$): o Un elettrodo di registrazione misura continuamente il potenziale di membrana reale dell'assone. 
     \item Confronto con il command voltage: o Il valore misurato di Vm viene confrontato con un valore di riferimento predefinito (detto command voltage), impostato dallo sperimentatore. 
-    \item Correzione tramite amplificatore: o Se $V_m$ $\ne$ command voltage, un amplificatore di voltage clamp genera una corrente iniettata attraverso un secondo elettrodo (current-passing electrode), per riportare Vm al valore desiderato.  \\
+    \item Correzione tramite amplificatore: o Se $V_m$ $\ne$ command voltage, un amplificatore di voltage clamp genera una corrente iniettata attraverso un secondo elettrodo (current-passing electrode), per riportare Vm al valore desiderato.
     \item Corrente misurata = corrente ionica:
     \begin{itemize}
         \item La corrente necessaria per mantenere Vm costante è esattamente uguale (e opposta) alla corrente ionica che passerebbe attraverso i canali.
         \item Quindi misurando questa corrente iniettata, si ottiene la corrente ionica da analizzare.
     \end{itemize} 
 \end{enumerate}
+Si impongono variazioni di $V_{cmd}$ a gradino (per andare velocemente a regime) e si misura
+la corrente che fluisce, dalla g si ricavano:
+\begin{center}
+\begin{tikzpicture}[
+    declare function={
+        alphan(\x) = (abs(\x+55) < 0.001) ? 0.1 : 0.01*(\x+55)/(1 - exp(-(\x+55)/10));
+        betan(\x)  = 0.125*exp(-(\x+65)/80);
+        ninf(\x)   = alphan(\x)/(alphan(\x) + betan(\x));
+        taun(\x)   = 1/(alphan(\x) + betan(\x));
+        % Curve tratteggiate di approssimazione/confronto
+        alphanD(\x) = 0.58/(1 + exp(-(\x+15)/15));
+        ninfD(\x)   = 1/(1 + exp(-(\x+45)/14));
+        taunD(\x)   = 1.1 + 4.7*exp(-((\x+75)/35)^2);
+    }
+]
+
+% Primo grafico: alpha_n e beta_n
+\begin{axis}[
+    name=plot1,
+    width=5.4cm,
+    height=5.0cm,
+    xmin=-100, xmax=0,
+    ymin=0, ymax=0.5,
+    xtick={-80, -40, 0},
+    ytick={0, 0.1, 0.2, 0.3, 0.4, 0.5},
+    yticklabels={0.0, 0.1, 0.2, 0.3, 0.4, 0.5},
+    xlabel={$V$ (mV)},
+    ylabel={$\alpha$ or $\beta$ (1/ms)},
+    axis lines=left,
+    axis line style={-},
+    tick align=outside,
+    enlargelimits=false,
+    samples=120,
+    domain=-100:0,
+    clip=true
+]
+    \addplot[thick, black] {alphan(x)};
+    \addplot[thick, black] {betan(x)};
+    \addplot[thick, black, densely dashed] {alphanD(x)};
+    \node[anchor=south west] at (axis cs:-92, 0.20) {$\beta_n$};
+    \node[anchor=west] at (axis cs:-32, 0.21) {$\alpha_n$};
+\end{axis}
+
+% Secondo grafico: n_inf
+\begin{axis}[
+    name=plot2,
+    at={(plot1.east)},
+    anchor=west,
+    xshift=1.4cm,
+    width=5.4cm,
+    height=5.0cm,
+    xmin=-100, xmax=0,
+    ymin=0, ymax=1.0,
+    xtick={-80, -40, 0},
+    ytick={0, 0.2, 0.4, 0.6, 0.8, 1.0},
+    yticklabels={0.0, 0.2, 0.4, 0.6, 0.8, 1.0},
+    xlabel={$V$ (mV)},
+    ylabel={$n_\infty$},
+    axis lines=left,
+    axis line style={-},
+    tick align=outside,
+    enlargelimits=false,
+    samples=120,
+    domain=-100:0
+]
+    \addplot[thick, black] {ninf(x)};
+    \addplot[thick, black, densely dashed] {ninfD(x)};
+\end{axis}
+
+% Terzo grafico: tau_n
+\begin{axis}[
+    name=plot3,
+    at={(plot2.east)},
+    anchor=west,
+    xshift=1.4cm,
+    width=5.4cm,
+    height=5.0cm,
+    xmin=-100, xmax=0,
+    ymin=0, ymax=6,
+    xtick={-80, -40, 0},
+    ytick={0, 1, 2, 3, 4, 5, 6},
+    xlabel={$V$ (mV)},
+    ylabel={$\tau$ (ms)},
+    axis lines=left,
+    axis line style={-},
+    tick align=outside,
+    enlargelimits=false,
+    samples=120,
+    domain=-100:0
+]
+    \addplot[thick, black] {taun(x)};
+    \addplot[thick, black, densely dashed] {taunD(x)};
+\end{axis}
+
+\end{tikzpicture}
+\end{center}
+\vspace{1em}
+\begin{enumerate}
+    \item $\mathbf{\alpha_n(V)}$ \textbf{e} $\mathbf{\beta_n(V)}$ (\textit{primo grafico}):
+    \begin{itemize}
+        \item Tassi di apertura e chiusura dei canali di K$^+$.
+        \item Dipendono dal potenziale di membrana.
+        \item Hanno un comportamento esponenziale.
+    \end{itemize}
+
+    \vspace{0.6em}
+
+    \item $\mathbf{n_\infty(V)}$ (\textit{secondo grafico}):
+    \begin{itemize}
+        \item Valore a regime della variabile di attivazione \textbf{n} per ogni $V$.
+        \item Descrive la \textbf{probabilità a lungo termine} che un canale sia aperto.
+    \end{itemize}
+
+    \vspace{0.6em}
+
+    \item $\mathbf{\tau_n(V)}$ (\textit{terzo grafico}):
+    \begin{itemize}
+        \item Costante di tempo con cui \textbf{n} tende a $n_\infty$.
+        \item Determina la velocità con cui il sistema raggiunge l'equilibrio.
+    \end{itemize}
+\end{enumerate}
+
 \subsection{Conduttanze dei canali}
 \subsubsection{Canale del Potassio}
-Finisci
+Come già detto, la conduttanza del canale del potassio dipende dalla probabilità che il canale sia aperto, che a sua volta dipende dalla variabile di attivazione $n$:
+\begin{equation}
+    g_K = \bar{g}_K P_k,
+\end{equation} 
+dove $\bar{g}_k$ è la conduttanza massima (costante) e $P_k$ è la probabilità che il canale sia aperto: $$P_k = n^4$$
 \subsubsection{Canale del sodio}
 Meccanismo diverso rispetto al K+: presente anche lo stato di inattivazione. I canali sono aperti se non sono chiusi né inattivi. Per questo, la probabilità di apertura è data da:  
 \begin{equation}
